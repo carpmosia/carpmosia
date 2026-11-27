@@ -77,20 +77,21 @@
     trash:
     - FoodPacketCheesieTrash
 
+# Carpmosia-start - Added a new snack item: Cotton Puffs
 - type: entity
   name: Cotton Puffs
   parent: FoodSnackBase
   id: FoodSnackCottonPuffs
-  description: THE snack for moths! Now made with 100% recycled fiber (yes even the package). #CottonCo is proudly a subsidiary Getmore Chocolate Corp. Deep fried cotton. Yum!
+  description: THE snack for moths! Now made with 100% recycled fiber (yes even the package).
   components:
   - type: FlavorProfile
     flavors:
       - salty
       - fiber
   - type: Sprite
-    state: cottonpuffs
+    state: _Carpmosia/Objects/Consumable/Food/snacks.rsi/
   - type: Item
-    heldPrefix: cottonpuffs
+    heldPrefix: _Carpmosia/Objects/Consumable/Food/snacks.rsi/cottonpuffs
   - type: Edible
     requiresSpecialDigestion: true
     trash:
@@ -98,6 +99,7 @@
   - type: Tag
     tags:
     - ClothMade
+# Carpmosia-end - Added a new snack item: Cotton Puffs
 
 - type: entity
   name: chips
@@ -650,6 +652,7 @@
       - state: trash-inhand-right
         color: "#FFCC33"
 
+# Carpmosia-start - Added a new trash item: Cotton Puffs trash
 - type: entity
   categories: [ HideSpawnMenu ]
   parent: FoodPacketTrash
@@ -668,7 +671,7 @@
     - ClothMade
     - Trash
   - type: Sprite
-    state: cottonpuffs-trash
+    state: _Carpmosia/Objects/Consumable/Food/snacks.rsi/cottonpuffs-trash
   - type: Item
     inhandVisuals:
       left:
@@ -677,6 +680,7 @@
       right:
       - state: trash-inhand-right
         color: "#4294e2"
+# Carpmosia-end - Added a new trash item: Cotton Puffs trash
 
 - type: entity
   categories: [ HideSpawnMenu ]
