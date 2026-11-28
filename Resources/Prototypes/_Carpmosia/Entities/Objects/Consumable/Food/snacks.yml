@@ -1,7 +1,7 @@
 - type: entity
   parent: FoodSnackBase
   id: FoodSnackCottonPuffs
-  name: Cotton Puffs
+  name: cotton puffs
   description: THE snack for moths! Now compliant with legal carcinogen limits.
   components:
   - type: FlavorProfile
@@ -27,7 +27,7 @@
 - type: entity
   parent: FoodPacketTrash
   id: FoodPacketCottonTrash
-  name: Cotton Puffs
+  name: cotton puffs
   categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
