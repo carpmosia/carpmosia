@@ -37,17 +37,6 @@
   id: FoodPacketCottonTrash
   name: Cotton Puffs
   components:
-  - type: Edible
-    requiresSpecialDigestion: true
-  - type: Solution
-    solution:
-      reagents:
-      - ReagentId: Fiber
-        Quantity: 5
-  - type: Tag
-    tags:
-    - ClothMade
-    - Trash
   - type: Sprite
     sprite: _Carpmosia/Objects/Consumable/Food/snacks.rsi
     state: cottonpuffs-trash
