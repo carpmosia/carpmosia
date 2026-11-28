@@ -1,15 +1,8 @@
-# When adding new food also add to random spawner located in Resources\Prototypes\Entities\Markers\Spawners\Random\Food_Drinks\food_snack.yml
-
-# Snacks
-
-# "Snacks" means food in a packet. Down the line this stuff can have multiple
-# reagents and shit for healing or different effects.
-
 - type: entity
-  name: Cotton Puffs
   parent: FoodSnackBase
   id: FoodSnackCottonPuffs
-  description: THE snack for moths! Now made with 100% recycled fiber (yes even the package).
+  name: Cotton Puffs
+  description: THE snack for moths! Now compliant with legal carcinogen limits.
   components:
   - type: FlavorProfile
     flavors:
@@ -32,10 +25,10 @@
 # Trash
 
 - type: entity
-  categories: [ HideSpawnMenu ]
   parent: FoodPacketTrash
   id: FoodPacketCottonTrash
   name: Cotton Puffs
+  categories: [ HideSpawnMenu ]
   components:
   - type: Sprite
     sprite: _Carpmosia/Objects/Consumable/Food/snacks.rsi
