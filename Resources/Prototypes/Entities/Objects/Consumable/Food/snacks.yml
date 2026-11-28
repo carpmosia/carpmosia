@@ -77,30 +77,6 @@
     trash:
     - FoodPacketCheesieTrash
 
-# Carpmosia-start - Added a new snack item: Cotton Puffs
-# - type: entity
-#   name: Cotton Puffs
-#   parent: FoodSnackBase
-#   id: FoodSnackCottonPuffs
-#   description: THE snack for moths! Now made with 100% recycled fiber (yes even the package).
-#   components:
-#   - type: FlavorProfile
-#     flavors:
-#       - salty
-#       - fiber
-#   - type: Sprite
-#     state: _Carpmosia/Objects/Consumable/Food/snacks.rsi/
-#   - type: Item
-#     heldPrefix: _Carpmosia/Objects/Consumable/Food/snacks.rsi/cottonpuffs
-#   - type: Edible
-#     requiresSpecialDigestion: true
-#     trash:
-#     - FoodPacketCottonTrash
-#   - type: Tag
-#     tags:
-#     - ClothMade
-# Carpmosia-end - Added a new snack item: Cotton Puffs
-
 - type: entity
   name: chips
   parent: FoodSnackBase
@@ -651,36 +627,6 @@
       right:
       - state: trash-inhand-right
         color: "#FFCC33"
-
-# Carpmosia-start - Added a new trash item: Cotton Puffs trash
-# - type: entity
-#   categories: [ HideSpawnMenu ]
-#   parent: FoodPacketTrash
-#   id: FoodPacketCottonTrash
-#   name: Cotton Puffs
-#   components:
-#   - type: Edible
-#     requiresSpecialDigestion: true
-#   - type: Solution
-#     solution:
-#       reagents:
-#       - ReagentId: Fiber
-#         Quantity: 5
-#   - type: Tag
-#     tags:
-#     - ClothMade
-#     - Trash
-#   - type: Sprite
-#     state: _Carpmosia/Objects/Consumable/Food/snacks.rsi/cottonpuffs-trash
-#   - type: Item
-#     inhandVisuals:
-#       left:
-#       - state: trash-inhand-left
-#         color: "#4294e2"
-#       right:
-#       - state: trash-inhand-right
-#         color: "#4294e2"
-# Carpmosia-end - Added a new trash item: Cotton Puffs trash
 
 - type: entity
   categories: [ HideSpawnMenu ]
