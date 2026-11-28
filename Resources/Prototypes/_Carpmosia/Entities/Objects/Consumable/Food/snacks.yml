@@ -2,7 +2,7 @@
   parent: FoodSnackBase
   id: FoodSnackCottonPuffs
   name: cotton puffs
-  description: THE snack for moths! Now compliant with legal carcinogen limits.
+  description: THE snack for moths! Now made with 100% recycled fiber.
   components:
   - type: FlavorProfile
     flavors:
@@ -18,6 +18,11 @@
     requiresSpecialDigestion: true
     trash:
     - FoodPacketCottonTrash
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Fiber
+        Quantity: 10
   - type: Tag
     tags:
     - ClothMade
