@@ -60,10 +60,10 @@
     drawdepth: Mobs
     layers:
     - map: ["enum.DamageStateVisualLayers.Base"]
-      sprite: _Carpmosia/Mobs/Animals/kitti.rsi
+      sprite: _Carpmosia/Mobs/Animals/Ancestors/kitti.rsi
       state: kitti
     - map: [ "overlay" ]
-      sprite: _Carpmosia/Mobs/Animals/kitti.rsi
+      sprite: _Carpmosia/Mobs/Animals/Ancestors/kitti.rsi
       state: overlay-none
     - map: [ "jumpsuit" ]
     - map: ["enum.HumanoidVisualLayers.Handcuffs"]
