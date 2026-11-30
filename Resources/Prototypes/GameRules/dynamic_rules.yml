@@ -43,13 +43,15 @@
           - !type:MaxRuleOccurenceCondition
           - !type:PlayerCountCondition
             min: 20
-        - id: Wizard
-          weight: 5
-          conditions:
-          - !type:HasBudgetCondition
-          - !type:MaxRuleOccurenceCondition
-          - !type:PlayerCountCondition
-            min: 10
+        # Carpmosia-start - Kill wizard
+        #- id: Wizard
+        #  weight: 5
+        #  conditions:
+        #  - !type:HasBudgetCondition
+        #  - !type:MaxRuleOccurenceCondition
+        #  - !type:PlayerCountCondition
+        #    min: 10
+        # Carpmosia-end - Kill wizard
         - id: Xenoborgs
           weight: 5
           conditions:
@@ -186,13 +188,15 @@
             min: 20
           - !type:RoundDurationCondition
             min: 2700 # 45 minutes
-        - id: WizardSpawn
-          weight: 10
-          conditions:
-          - !type:HasBudgetCondition
-          - !type:MaxRuleOccurenceCondition
-          - !type:PlayerCountCondition
-            min: 20
-          - !type:RoundDurationCondition
-            min: 2700 # 45 minutes
+        # Carpmosia-start - Kill wizard
+        #- id: WizardSpawn
+        #  weight: 10
+        #  conditions:
+        #  - !type:HasBudgetCondition
+        #  - !type:MaxRuleOccurenceCondition
+        #  - !type:PlayerCountCondition
+        #    min: 20
+        #  - !type:RoundDurationCondition
+        #    min: 2700 # 45 minutes
+        # Carpmosia-end- Kill wizard
 
