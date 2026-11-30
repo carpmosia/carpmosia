@@ -64,12 +64,12 @@ public sealed class ForceMapTest : GameTest
 
         // Try changing to a valid map
         _sConsoleHost.ExecuteCommand($"forcemap {TestMapEligibleName}");
-        Assert.That(_sGameMapManager.GetSelectedMap()?.Select(x => x.ID), Is.EqualTo([DefaultMapName]), // Carpmosia-edit - Multistation
+        Assert.That(_sGameMapManager.GetSelectedMap()?.Select(x => x.ID), Is.EqualTo([TestMapEligibleName]), // Carpmosia-edit - Multistation
             $"Forcemap failed with a valid map ({TestMapEligibleName})");
 
         // Try changing to a map that exists but is ineligible
         _sConsoleHost.ExecuteCommand($"forcemap {TestMapIneligibleName}");
-        Assert.That(_sGameMapManager.GetSelectedMap()?.Select(x => x.ID), Is.EqualTo([DefaultMapName]), // Carpmosia-edit - Multistation
+        Assert.That(_sGameMapManager.GetSelectedMap()?.Select(x => x.ID), Is.EqualTo([TestMapIneligibleName]), // Carpmosia-edit - Multistation
             $"Forcemap failed with valid but ineligible map ({TestMapIneligibleName})!");
 
         // Try clearing the force-selected map
