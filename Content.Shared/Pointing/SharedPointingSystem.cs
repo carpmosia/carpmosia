@@ -147,7 +147,8 @@ public abstract partial class SharedPointingSystem : EntitySystem
 
         // DO NOT FLAG AS PREDICTED
         // We can't predict animations properly and do not need the entity to be accurate.
-        var arrow = EntityManager.CreateEntityUninitialized("PointingArrow", coordinates);
+        var pointerData = GetPointerData(pointer); // Carpmosia-edit - Pointing modifier
+        var arrow = EntityManager.CreateEntityUninitialized(pointerData.Pointer, coordinates); // Carpmosia-edit - Pointing modifier
 
         var pointing = Comp<PointingArrowComponent>(arrow);
         pointing.StartPosition = TransformSystem
@@ -160,7 +161,7 @@ public abstract partial class SharedPointingSystem : EntitySystem
 
         ConfigureArrow(pointer, arrow, pointing);
         EntityManager.InitializeAndStartEntity(arrow);
-        AfterPoint(pointer, mapCoordinates, pointed);
+        AfterPoint(pointer, mapCoordinates, pointed, pointerData); // Carpmosia-edit - Pointing modifier
 
         return arrow;
     }
@@ -195,9 +196,10 @@ public abstract partial class SharedPointingSystem : EntitySystem
     protected virtual void AfterPoint(
         EntityUid pointer,
         MapCoordinates mapCoordinates,
-        EntityUid pointed)
+        EntityUid pointed, // Carpmosia-edit - Pointing modifier
+        PointerData data) // Carpmosia-edit - Pointing modifier
     {
-        var (pointedMessageTarget, selfMessage, othersMessage, targetMessage) = GetPointingMessages(pointer, pointed, mapCoordinates);
+        var (pointedMessageTarget, selfMessage, othersMessage, targetMessage) = GetPointingMessages(pointer, pointed, mapCoordinates, data); // Carpmosia-edit - Pointing modifier
         var selfPopupType = pointer == pointedMessageTarget ? PopupType.Medium : PopupType.Small;
         Popup.PopupEntity(selfMessage, pointer, pointer, selfPopupType);
 
@@ -234,17 +236,20 @@ public abstract partial class SharedPointingSystem : EntitySystem
     private (EntityUid Pointed, string Self, string Others, string? Target) GetPointingMessages(
         EntityUid pointer,
         EntityUid pointed,
-        MapCoordinates mapCoordinates)
+        MapCoordinates mapCoordinates, // Carpmosia-edit - Pointing modifier
+        PointerData data) // Carpmosia-edit - Pointing modifier
     {
         var pointerName = Identity.Entity(pointer, EntityManager);
+        var phraseSelf = Loc.GetString(data.PhraseSelf);
+        var phraseOther = Loc.GetString(data.PhraseOther);
 
         if (!Exists(pointed))
         {
             var tileName = GetTileName(mapCoordinates);
 
             return (pointed,
-                Loc.GetString("pointing-system-point-at-tile", ("tileName", tileName)),
-                Loc.GetString("pointing-system-other-point-at-tile", ("otherName", pointerName), ("tileName", tileName)),
+                Loc.GetString("pointing-system-point-at-tile", ("tileName", tileName), ("phrase", phraseSelf)), // Carpmosia-edit - Pointing modifier
+                Loc.GetString("pointing-system-other-point-at-tile", ("otherName", pointerName), ("tileName", tileName), ("phrase", phraseOther)), // Carpmosia-edit - Pointing modifier
                 null);
         }
 
@@ -259,25 +264,25 @@ public abstract partial class SharedPointingSystem : EntitySystem
             if (pointingAtSelf)
             {
                 return (effectivePointed,
-                    Loc.GetString("pointing-system-point-in-own-inventory-self", ("item", itemName)),
-                    Loc.GetString("pointing-system-point-in-own-inventory-others", ("item", itemName), ("pointer", pointerName)),
+                    Loc.GetString("pointing-system-point-in-own-inventory-self", ("item", itemName), ("phrase", phraseSelf)), // Carpmosia-edit - Pointing modifier
+                    Loc.GetString("pointing-system-point-in-own-inventory-others", ("item", itemName), ("pointer", pointerName), ("phrase", phraseOther)), // Carpmosia-edit - Pointing modifier
                     null);
             }
 
             return (effectivePointed,
-                Loc.GetString("pointing-system-point-in-other-inventory-self", ("item", itemName), ("wearer", pointedName)),
-                Loc.GetString("pointing-system-point-in-other-inventory-others", ("item", itemName), ("pointer", pointerName), ("wearer", pointedName)),
+                Loc.GetString("pointing-system-point-in-other-inventory-self", ("item", itemName), ("wearer", pointedName), ("phrase", phraseSelf)), // Carpmosia-edit - Pointing modifier
+                Loc.GetString("pointing-system-point-in-other-inventory-others", ("item", itemName), ("pointer", pointerName), ("wearer", pointedName), ("phrase", phraseOther)), // Carpmosia-edit - Pointing modifier
                 Loc.GetString("pointing-system-point-in-other-inventory-target", ("item", itemName), ("pointer", pointerName)));
         }
 
         return (effectivePointed,
             pointingAtSelf
-                ? Loc.GetString("pointing-system-point-at-self")
-                : Loc.GetString("pointing-system-point-at-other", ("other", pointedName)),
+                ? Loc.GetString("pointing-system-point-at-self", ("phrase", phraseSelf)) // Carpmosia-edit - Pointing modifier
+                : Loc.GetString("pointing-system-point-at-other", ("other", pointedName), ("phrase", phraseSelf)), // Carpmosia-edit - Pointing modifier
             pointingAtSelf
-                ? Loc.GetString("pointing-system-point-at-self-others", ("otherName", pointerName), ("other", pointerName))
-                : Loc.GetString("pointing-system-point-at-other-others", ("otherName", pointerName), ("other", pointedName)),
-            pointingAtSelf ? null : Loc.GetString("pointing-system-point-at-you-other", ("otherName", pointerName)));
+                ? Loc.GetString("pointing-system-point-at-self-others", ("otherName", pointerName), ("other", pointerName), ("phrase", phraseOther)) // Carpmosia-edit - Pointing modifier
+                : Loc.GetString("pointing-system-point-at-other-others", ("otherName", pointerName), ("other", pointedName), ("phrase", phraseOther)), // Carpmosia-edit - Pointing modifier
+            pointingAtSelf ? null : Loc.GetString("pointing-system-point-at-you-other", ("otherName", pointerName), ("phrase", phraseOther))); // Carpmosia-edit - Pointing modifier
     }
 
     protected EntityUid GetPointingTarget(EntityUid pointed)

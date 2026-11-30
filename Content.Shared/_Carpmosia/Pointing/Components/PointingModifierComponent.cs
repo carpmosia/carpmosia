@@ -1,9 +1,9 @@
 using Robust.Shared.Prototypes;
 
-namespace Content.Server.Pointing.Components;
+namespace Content.Shared.Pointing.Components;
 
 /// <summary>
-/// Modifies the icon & phrase used in pointing when held in hand
+/// Modifies the icon and phrase used in pointing when held in hand
 /// </summary>
 [RegisterComponent]
 public sealed partial class PointingModifierComponent : Component

@@ -1,9 +1,11 @@
 using Robust.Shared.GameStates;
 using System.Numerics;
+using Robust.Shared.Prototypes; // Carpmosia-edit - Pointing modifier
 
 namespace Content.Shared.Pointing.Components;
 
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState, AutoGenerateComponentPause]
+[EntityCategory("HideSpawnMenu")] // Carpmosia-edit - Pointing modifier
 public sealed partial class PointingArrowComponent : Component
 {
     /// <summary>

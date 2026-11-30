@@ -19,9 +19,10 @@ public sealed partial class PointingSystem : SharedPointingSystem
     protected override void AfterPoint(
         EntityUid player,
         MapCoordinates mapCoordsPointed,
-        EntityUid pointed)
+        EntityUid pointed, // Carpmosia-edit - Pointing modifier
+        PointerData data) // Carpmosia-edit - Pointing modifier
     {
-        base.AfterPoint(player, mapCoordsPointed, pointed);
+        base.AfterPoint(player, mapCoordsPointed, pointed, data); // Carpmosia-edit - Pointing modifier
 
         if (Exists(pointed))
         {
