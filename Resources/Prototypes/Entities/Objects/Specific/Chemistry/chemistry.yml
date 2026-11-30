@@ -312,7 +312,7 @@
   - type: Sprite
     sprite: _Carpmosia/Objects/Specific/Chemistry/beaker_cryostasis.rsi # Carpmosia-edit - chem resprite
     layers:
-      - state: cryo # Carpmosia-edit - chem resprite
+    - state: cryo # Carpmosia-edit - chem resprite
   - type: SolutionContainerVisuals
     maxFillLevels: 0
 
@@ -344,32 +344,32 @@
   # Carpmosia-end - chem resprite
 
 - type: entity
-  parent: [BluespaceBeaker, JugPunctTranex]
+  parent: [BluespaceBeaker, SolLargePunctTranex] # Carpmosia-edit - Closable Jugs
   id: BluespaceBeakerPunctTranex
   suffix: punct & tranex
 
 - type: entity
-  parent: [BluespaceBeaker, JugPyraDerma]
+  parent: [BluespaceBeaker, SolLargePyraDerma] # Carpmosia-edit - Closable Jugs
   id: BluespaceBeakerPyraDerma
   suffix: pyra & derma
 
 - type: entity
-  parent: [BluespaceBeaker, JugDexPlusSaline]
+  parent: [BluespaceBeaker, SolLargeDexPlusSaline] # Carpmosia-edit - Closable Jugs
   id: BluespaceBeakerDexPlusSaline
   suffix: dex+ & saline
 
 - type: entity
-  parent: [BluespaceBeaker, JugTrico]
+  parent: [BluespaceBeaker, SolLargeTrico] # Carpmosia-edit - Closable Jugs
   id: BluespaceBeakerTrico
   suffix: tricordrazine
 
 - type: entity
-  parent: [BluespaceBeaker, JugBlood]
+  parent: [BluespaceBeaker, SolLargeBlood] # Carpmosia-edit - Closable Jugs
   id: BluespaceBeakerBlood
   suffix: blood
 
 - type: entity
-  parent: [BluespaceBeaker, JugWater]
+  parent: [BluespaceBeaker, SolLargeWater] # Carpmosia-edit - Closable Jugs
   id: BluespaceBeakerWater
   suffix: water
 
