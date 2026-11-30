@@ -328,20 +328,50 @@
   # Carpmosia-start - chem resprite
     sprite: _Carpmosia/Objects/Specific/Chemistry/beaker_bluespace.rsi
     layers:
-      - state: bluespace
-      - state: bluespace1
-        map: ["enum.SolutionContainerLayers.Fill"]
-        visible: false
-      - state: bluespace-overlay
-  - type: Item
-    size: Normal
-    sprite: _Carpmosia/Objects/Specific/Chemistry/beaker_bluespace.rsi
+    - state: bluespace
+    - state: bluespace1
+      map: ["enum.SolutionContainerLayers.Fill"]
+      visible: false
+    - state: bluespace-overlay
   - type: SolutionContainerVisuals
     maxFillLevels: 9
     inHandsMaxFillLevels: 2
     fillBaseName: bluespace
     inHandsFillBaseName: -fill-
+  - type: Item
+    size: Normal
+    sprite: _Carpmosia/Objects/Specific/Chemistry/beaker_bluespace.rsi
   # Carpmosia-end - chem resprite
+
+- type: entity
+  parent: [BluespaceBeaker, JugPunctTranex]
+  id: BluespaceBeakerPunctTranex
+  suffix: punct & tranex
+
+- type: entity
+  parent: [BluespaceBeaker, JugPyraDerma]
+  id: BluespaceBeakerPyraDerma
+  suffix: pyra & derma
+
+- type: entity
+  parent: [BluespaceBeaker, JugDexPlusSaline]
+  id: BluespaceBeakerDexPlusSaline
+  suffix: dex+ & saline
+
+- type: entity
+  parent: [BluespaceBeaker, JugTrico]
+  id: BluespaceBeakerTrico
+  suffix: tricordrazine
+
+- type: entity
+  parent: [BluespaceBeaker, JugBlood]
+  id: BluespaceBeakerBlood
+  suffix: blood
+
+- type: entity
+  parent: [BluespaceBeaker, JugWater]
+  id: BluespaceBeakerWater
+  suffix: water
 
 - type: entity
   name: dropper
