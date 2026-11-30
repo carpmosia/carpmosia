@@ -545,10 +545,6 @@
     tags:
     - Diagonal
     - SmeltingImmune
-  # Carpmosia-start - Respritening
-  - type: IconSmooth
-    key: wall_plastitanium
-  # Carpmosia-end - Respritening
 
 - type: entity
   parent: [ WallPlastitaniumDiagonalIndestructible, StructureHealthWallStrong ]
@@ -704,11 +700,6 @@
   - type: Icon
     sprite: Structures/Walls/reinforced-diagonal.rsi
     state: state0
-  # Carpmosia-start - Respritening
-  - type: IconSmooth
-    mode: DiagonalPlus
-    key: wall_basic
-  # Carpmosia-end - Respritening
   - type: Damageable
     damageModifierSet: PlasteelStaticMod
   - type: Destructible
@@ -886,10 +877,6 @@
       - *ChangeNodeReinforcedGirder
       - *SoundMetalSlam
       - *SpawnPlasteel
-  # Carpmosia-start - Respritening
-  - type: IconSmooth
-    key: wall_shuttle
-  # Carpmosia-end - Respritening
   - type: Construction
     graph: Girder
     node: diagonalshuttleWall
@@ -1043,11 +1030,6 @@
   - type: Icon
     sprite: Structures/Walls/solid-diagonal.rsi
     state: state0
-  # Carpmosia-start - Respritening
-  - type: IconSmooth
-    mode: DiagonalPlus
-    key: wall_basic
-  # Carpmosia-end - Respritening
   - type: Destructible
     thresholds:
     - trigger: *DamageWallNormal
