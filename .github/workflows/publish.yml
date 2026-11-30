@@ -86,7 +86,7 @@ jobs:
     #     REPO: ${{ github.repository }}
     #     BRANCH: stable
     #     CHANGELOG_REPO_PATH: Resources/Changelog/_Carpmosia
-    #     EXTRA_CATEGORIES: Admin,Maps,Rules
+    #     PRIMARY_CHANGELOG: Carpmosia
     #     GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     #     LAST_PUBLISH_SHA: ${{ steps.last-publish.outputs.last_publish_sha }}
 
