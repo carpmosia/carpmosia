@@ -10,8 +10,12 @@
     sprite: Structures/Windows/exo-resin-borg.rsi
     state: full
   - type: IconSmooth
-    key: window_xenoborg # Carpmosia-edit - Respritening
+    key: windows-exo-borg
     states:
-    - !type:CornerSpriteSmoothing
-      mask: [ window_xenoborg ] # Carpmosia-edit - Respritening
-      base: xenoborg
+    - !type:CardinalCornerSpriteSmoothing
+      mask: [ windows-exo-borg ]
+      altMask:
+      - walls-exo-borg
+      - grilles
+      - doors
+      base: window

@@ -48,10 +48,29 @@
     fx: EffectRCDDeconstruct4
   - type: Airtight
   - type: IconSmooth
-    key: window_glass # Carpmosia-edit - Respritening
+    key: windows
     states:
-    - !type:CornerSpriteSmoothing
-      mask: [ window_glass ] # Carpmosia-edit - Respritening
+    - !type:CardinalCornerSpriteSmoothing
+      mask: [ windows ]
+      altMask:
+      - windows-reinf
+      - windows-tinted
+      - windows-plasma
+      - windows-plasma-reinf
+      - windows-uranium
+      - windows-uranium-reinf
+      - windows-exo
+      - windows-shuttle
+      - windows-plastitanium
+      - windows-regal
+      - walls-exo
+      - walls-shuttle
+      - walls-plastitanium
+      - walls-material
+      - walls-marble
+      - walls
+      - grilles
+      - doors
       base: window
   # - type: PlacementReplacement # Carpmosia-edit - Better diagonals
   #   key: walls # Carpmosia-edit - Better diagonals
@@ -114,11 +133,30 @@
   - type: Icon
     sprite: Structures/Windows/window-tinted.rsi
   - type: IconSmooth
-    key: window_tinted # Carpmosia-edit - Respritening
+    key: windows-tinted
     states:
-    - !type:CornerSpriteSmoothing
-      mask: [ window_tinted ] # Carpmosia-edit - Respritening
-      base: twindow
+    - !type:CardinalCornerSpriteSmoothing
+      mask: [ windows-tinted ]
+      altMask:
+      - windows
+      - windows-reinf
+      - windows-plasma
+      - windows-plasma-reinf
+      - windows-uranium
+      - windows-uranium-reinf
+      - windows-exo
+      - windows-shuttle
+      - windows-plastitanium
+      - windows-regal
+      - walls-exo
+      - walls-shuttle
+      - walls-plastitanium
+      - walls-material
+      - walls-marble
+      - walls
+      - grilles
+      - doors
+      base: window
   - type: Construction
     graph: Window
     node: tintedWindow
@@ -327,8 +365,13 @@
     - Window
   - type: IconSmooth
     states:
-    - !type:DiagonalPlusSpriteSmoothing # Carpmosia-edit - Respritening
-      mask: [ window_glass ] # Carpmosia-edit - Respritening
+    - !type:DiagonalSpriteSmoothing
+      mask:
+      - walls
+      - windows
+      - grilles
+      - marble
+      - doors
       base: state
   - type: Icon
     sprite: Structures/Windows/window-base-diagonal.rsi
