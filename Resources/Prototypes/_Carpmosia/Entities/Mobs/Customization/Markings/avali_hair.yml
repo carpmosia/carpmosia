@@ -15,10 +15,10 @@
   bodyPart: HeadTop
   groupWhitelist: [Avali]
   sprites:
-    - sprite: _Carpmosia/Mobs/Customization/Avali/avali_crests.rsi # Starlight sprites
-      state: avali_crest_cockatiel_primary
-    - sprite: _Carpmosia/Mobs/Customization/Avali/avali_crests.rsi # Starlight sprites
-      state: avali_crest_cockatiel_secondary
+  - sprite: _Carpmosia/Mobs/Customization/Avali/avali_crests.rsi # Starlight sprites
+    state: avali_crest_cockatiel_primary
+  - sprite: _Carpmosia/Mobs/Customization/Avali/avali_crests.rsi # Starlight sprites
+    state: avali_crest_cockatiel_secondary
 
 - type: marking
   id: AvaliHairCockatoo
