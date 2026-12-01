@@ -302,6 +302,10 @@
 - type: entity
   parent: [ OrganAvaliVisual, OrganBaseEyes, OrganAvaliInternal ]
   id: OrganAvaliEyes
+  components:
+  - type: EyeBlinking
+    eyelidsSprite: /Textures/Mobs/Species/Moth/parts.rsi
+  - type: Appearance
 
 - type: entity
   parent: [ OrganBaseTongue, OrganSpriteHumanInternal, OrganAvaliInternal ]
