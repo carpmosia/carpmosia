@@ -29,9 +29,7 @@
     states:
     # Carpmosia-start - Respritening
     - !type:CornerSpriteSmoothing
-      mask:
-      - windows-plasma
-      - windows-plasma-reinf
+      mask: [ windows-plasma ]
     # Carpmosia-end - Respritening
       base: window
   - type: Construction
@@ -143,9 +141,7 @@
     states:
     # Carpmosia-start - Respritening
     - !type:DiagonalPlusSpriteSmoothing
-      mask:
-      - windows-plasma
-      - windows-plasma-reinf
+      mask: [ windows-plasma ]
     # Carpmosia-end - Respritening
       base: state
   - type: Icon

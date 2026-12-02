@@ -29,9 +29,7 @@
     states:
     # Carpmosia-start - Respritening
     - !type:CornerSpriteSmoothing
-      mask:
-      - windows-uranium
-      - windows-uranium-reinf
+      mask: [ windows-uranium ]
     # Carpmosia-end - Respritening
       base: window
   - type: Construction
@@ -142,9 +140,7 @@
     states:
     # Carpmosia-start - Respritening
     - !type:DiagonalPlusSpriteSmoothing
-      mask:
-      - windows-uranium
-      - windows-uranium-reinf
+      mask: [ windows-uranium ]
     # Carpmosia-end - Respritening
       base: state
   - type: Icon

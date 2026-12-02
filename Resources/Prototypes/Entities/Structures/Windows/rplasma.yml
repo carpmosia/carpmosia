@@ -30,13 +30,11 @@
             min: 1
             max: 2
   - type: IconSmooth
-    key: windows-plasma-reinf
+    key: windows-plasma # Carpmosia-edit - Respritening
     states:
     # Carpmosia-start - Respritening
     - !type:CornerSpriteSmoothing
-      mask:
-      - windows-plasma
-      - windows-plasma-reinf
+      mask: [ windows-plasma ]
     # Carpmosia-end - Respritening
       base: window
   - type: Construction
@@ -148,9 +146,7 @@
     states:
     # Carpmosia-start - Respritening
     - !type:DiagonalPlusSpriteSmoothing
-      mask:
-      - windows-plasma
-      - windows-plasma-reinf
+      mask: [ windows-plasma ]
     # Carpmosia-end - Respritening
       base: state
   - type: Icon

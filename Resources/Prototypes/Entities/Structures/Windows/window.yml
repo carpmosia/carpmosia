@@ -52,9 +52,7 @@
     states:
     # Carpmosia-start - Respritening
     - !type:CornerSpriteSmoothing
-      mask:
-      - windows
-      - windows-reinf
+      mask: [ windows ]
     # Carpmosia-end - Respritening
       base: window
   # - type: PlacementReplacement # Carpmosia-edit - Better diagonals
