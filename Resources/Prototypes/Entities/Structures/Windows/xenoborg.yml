@@ -12,10 +12,8 @@
   - type: IconSmooth
     key: windows-exo-borg
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
       mask: [ windows-exo-borg ]
-      altMask:
-      - walls-exo-borg
-      - grilles
-      - doors
+    # Carpmosia-end - Respritening
       base: window
