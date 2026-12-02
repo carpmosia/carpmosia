@@ -466,7 +466,7 @@
 
 # Glass Airlocks
 - type: entity
-  parent: AirlockGlass
+  parent: AirlockServiceGlass # Carpmosia-edit - Respritening
   id: AirlockServiceGlassLocked
   suffix: Service, Locked
   components:
