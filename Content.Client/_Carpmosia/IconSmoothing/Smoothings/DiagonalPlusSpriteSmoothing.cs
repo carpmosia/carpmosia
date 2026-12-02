@@ -16,7 +16,11 @@ public sealed partial class DiagonalPlusSpriteSmoothing : CornerSpriteSmoothing
 
     public override IEnumerable<SpriteLayer> EnumerateStates(HashSet<string>?[] layers, Entity<SpriteComponent> entity, SpriteSystem sprite)
     {
-        // Skip hardcoded check since I'm not using the value
+        if (!GetCorners(2, out var mask))
+        {
+            DebugTools.Assert($"Hardcoded check in {nameof(DiagonalSpriteSmoothing)} failed to return a mask!");
+            yield break;
+        }
 
         var match = Direction8Flag.None;
         for (byte i = 0; i <= (byte)Direction.East; i++)
@@ -25,25 +29,11 @@ public sealed partial class DiagonalPlusSpriteSmoothing : CornerSpriteSmoothing
                 match |= (Direction8Flag)(1 << i);
         }
 
-        yield return new SpriteLayer(LayerKey, GetState(match));
+        yield return new SpriteLayer(LayerKey, GetState((byte)(match & mask)));
     }
 
-    private string GetState(Direction8Flag match)
+    private string GetState(byte match)
     {
-        const Direction8Flag fullCorner = Direction8Flag.South | Direction8Flag.SouthEast | Direction8Flag.East;
-        DebugTools.Assert((match & ~fullCorner) == 0, "Extra flags in match");
-
-        return (match & fullCorner) switch
-        {
-            fullCorner
-                => Base + 4,
-            Direction8Flag.South | Direction8Flag.East // Missing corner
-                => Base + 3,
-            Direction8Flag.East or (Direction8Flag.East | Direction8Flag.SouthEast) // Added corner doesn't matter
-                => Base + 2,
-            Direction8Flag.South or (Direction8Flag.South | Direction8Flag.SouthEast) // Added corner doesn't matter
-                => Base + 1,
-            _ => Base + 0,
-        };
+        return Base + match;
     }
 }
