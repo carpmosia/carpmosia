@@ -5,7 +5,7 @@ namespace Content.Client.IconSmoothing.Smoothings;
 
 /// <summary>
 /// Calculates a sprite state from Cardinal Direction flags.
-/// Shrimple as that.
+/// Different from DiagonalSpriteSmoothing in that it provides information on which entities are connected, rather than a strict binary.
 /// </summary>
 public sealed partial class DiagonalPlusSpriteSmoothing : CornerSpriteSmoothing
 {

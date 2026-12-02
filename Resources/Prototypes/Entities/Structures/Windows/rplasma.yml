@@ -32,27 +32,12 @@
   - type: IconSmooth
     key: windows-plasma-reinf
     states:
-    - !type:CardinalCornerSpriteSmoothing
-      mask: [ windows-plasma-reinf ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
+      mask:
       - windows-plasma
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      - windows-plasma-reinf
+    # Carpmosia-end - Respritening
       base: window
   - type: Construction
     graph: Window
@@ -161,13 +146,12 @@
     - Window
   - type: IconSmooth
     states:
-    - !type:DiagonalSpriteSmoothing
+    # Carpmosia-start - Respritening
+    - !type:DiagonalPlusSpriteSmoothing
       mask:
-      - walls
-      - windows
-      - grilles
-      - marble
-      - doors
+      - windows-plasma
+      - windows-plasma-reinf
+    # Carpmosia-end - Respritening
       base: state
   - type: Icon
     sprite: Structures/Windows/window-diagonal-plasma-reinf.rsi
