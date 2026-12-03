@@ -1,0 +1,48 @@
+- type: entity
+  parent: FoodSnackBase
+  id: FoodSnackCottonPuffs
+  name: cotton puffs
+  description: THE snack for moths! Now made with 100% recycled fiber.
+  components:
+  - type: FlavorProfile
+    flavors:
+    - salty
+    - fiber
+  - type: Sprite
+    sprite: _Carpmosia/Objects/Consumable/Food/snacks.rsi
+    state: cottonpuffs
+  - type: Item
+    sprite: _Carpmosia/Objects/Consumable/Food/snacks.rsi
+    heldPrefix: cottonpuffs
+  - type: Edible
+    requiresSpecialDigestion: true
+    trash:
+    - FoodPacketCottonTrash
+  - type: Solution
+    solution:
+      reagents:
+      - ReagentId: Fiber
+        Quantity: 10
+  - type: Tag
+    tags:
+    - ClothMade
+
+# Trash
+
+- type: entity
+  parent: FoodPacketTrash
+  id: FoodPacketCottonTrash
+  name: cotton puffs
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Objects/Consumable/Food/snacks.rsi
+    state: cottonpuffs-trash
+  - type: Item
+    inhandVisuals:
+      left:
+      - state: trash-inhand-left
+        color: "#4294e2"
+      right:
+      - state: trash-inhand-right
+        color: "#4294e2"
