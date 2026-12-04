@@ -6,8 +6,10 @@
   components:
   - type: Action
     useDelay: 2
-    icon: Interface/Emotes/chime.png
     checkCanInteract: false
+  - type: Sprite
+    layers:
+    - texture: Interface/Emotes/chime.png
   - type: InstantAction
     event: !type:EmoteActionEvent
       emote: PhoneRing
