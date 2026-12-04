@@ -13,6 +13,17 @@ chat-emote-msg-meow = meows.
 chat-emote-msg-purr = purrs.
 chat-emote-msg-trill = trills.
 
+# Avali
+## Emote Names
+chat-emote-name-squawk = Squawk
+chat-emote-name-call = Call
+chat-emote-name-scree = Scree
+
+## Emote Messages
+chat-emote-msg-squawk = squawks.
+chat-emote-msg-call = calls.
+chat-emote-msg-scree = screes.
+
 # Phones
 ## Emote Names
 chat-emote-name-phone-ring = Ring

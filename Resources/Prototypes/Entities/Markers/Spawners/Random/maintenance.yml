@@ -88,7 +88,8 @@
       - id: ClothingShoesLeather
       - id: ClothingShoesBootsSalvage
       - id: ClothingShoesBootsWork
-      - id: ClothingShoesTourist
+      - id: ClothingShoesSandalsBlack
+      - id: ClothingShoesSandalsBrown
       - id: ClothingUniformJumpsuitLoungewear
       - id: ClothingHeadHatCowboyRed
     # Uncommon Group
@@ -160,14 +161,14 @@
         - id: ClothingNeckGoldAutismPin
     # Rare Group
     - !type:GroupSelector
-      weight: 2
+      weight: 15
       children:
       - id: DrinkMugDog
       - id: CigarGold
       - id: ClothingUniformJumpsuitFamilyGuy
       - id: WristwatchGold
       - id: RubberStampGreytide
-      - id: RubberStampPawesome # Carpmosia-edit - Pawsome Stamp
+      - id: RubberStampPawesome # Carpmosia-edit - Pawesome Stamp
       - id: MysteryLighterBox
 
 - type: entity
