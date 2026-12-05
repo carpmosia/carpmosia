@@ -240,8 +240,8 @@ public abstract partial class SharedPointingSystem : EntitySystem
         PointerData data) // Carpmosia-edit - Pointing modifier
     {
         var pointerName = Identity.Entity(pointer, EntityManager);
-        var phraseSelf = Loc.GetString(data.PhraseSelf);
-        var phraseOther = Loc.GetString(data.PhraseOther);
+        var phraseSelf = Loc.GetString(data.PhraseSelf); // Carpmosia-edit - Pointing modifier
+        var phraseOther = Loc.GetString(data.PhraseOther); // Carpmosia-edit - Pointing modifier
 
         if (!Exists(pointed))
         {
