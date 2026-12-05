@@ -1,7 +1,7 @@
 - type: entity
-  parent: TechnologyDisk
+  parent: [ TechnologyDiskT2, TechnologyDiskArsenal, TechnologyDiskRare ]
   id: TechnologyDiskPKAModKits
-  suffix: rare.
+  name: PKA upgrade disk
   description: A special techdisk containing information needed to manufacture modkits for the proto-kinetic accelerator.
   components:
   - type: TechnologyDisk
