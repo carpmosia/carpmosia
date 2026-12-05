@@ -144,25 +144,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: brick
 
 - type: entity
@@ -252,25 +256,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: meat
 
 - type: entity
@@ -383,25 +391,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: gold
 
 - type: entity
@@ -436,25 +448,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: plasma
   - type: RadiationBlocker
     resistance: 5
@@ -472,27 +488,29 @@
   - type: IconSmooth
     key: walls-plastitanium
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    - !type:CornerSpriteSmoothing # Carpmosia-edit - Respritening
       mask: [ walls-plastitanium ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #altMask:
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-material
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
   - type: Fixtures
     fixtures:
@@ -545,6 +563,14 @@
     tags:
     - Diagonal
     - SmeltingImmune
+  # Carpmosia-start - Respritening
+  - type: IconSmooth
+    key: walls-plastitanium
+    states:
+    - !type:DiagonalSpriteSmoothing
+      mask: [ walls-plastitanium ]
+      base: state
+  # Carpmosia-end - Respritening
 
 - type: entity
   parent: [ WallPlastitaniumDiagonalIndestructible, StructureHealthWallStrong ]
@@ -596,28 +622,30 @@
   - type: IconSmooth
     key: walls
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    - !type:CornerSpriteSmoothing # Carpmosia-edit - Respritening
       mask: [ walls ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #altMask:
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      #- walls-material
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
   - type: Appearance
   - type: GenericVisualizer
@@ -661,32 +689,34 @@
   - type: Construction
     graph: Girder
     node: reinforcedWallRust
-  - type: IconSmooth
-    key: walls
-    states:
-    - !type:CardinalCornerSpriteSmoothing
-      mask: [ walls ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
-      base: wall
+  # Carpmosia-start - Respritening # Why is this even separate?
+  #- type: IconSmooth
+  #  key: walls
+  #  states:
+  #  - !type:CardinalCornerSpriteSmoothing
+  #    mask: [ walls ]
+  #    altMask:
+  #    - windows
+  #    - windows-reinf
+  #    - windows-tinted
+  #    - windows-plasma
+  #    - windows-plasma-reinf
+  #    - windows-uranium
+  #    - windows-uranium-reinf
+  #    - windows-exo
+  #    - windows-shuttle
+  #    - windows-plastitanium
+  #    - windows-regal
+  #    - walls-exo
+  #    - walls-shuttle
+  #    - walls-plastitanium
+  #    - walls-material
+  #    - walls-marble
+  #    - walls
+  #    - grilles
+  #    - doors
+  #    base: wall
+  # Carpmosia-end - Respritening
     # Rusted walls should be made weaker through a damage mod status effect.
 
 - type: entity
@@ -711,6 +741,14 @@
       - *SpawnPlasteel
   - type: RadiationBlocker
     resistance: 5
+  # Carpmosia-start - Respritening
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:DiagonalPlusSpriteSmoothing
+      mask: [ walls ]
+      base: state
+  # Carpmosia-end - Respritening
 
 - type: entity
   parent: BaseWall
@@ -813,25 +851,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: silver
 
 #shuttle walls
@@ -884,6 +926,14 @@
     resistance: 5
   - type: StaticPrice
     price: 200
+  # Carpmosia-start - Respritening
+  - type: IconSmooth
+    key: walls-shuttle
+    states:
+    - !type:DiagonalSpriteSmoothing
+      mask: [ walls-shuttle ]
+      base: state
+  # Carpmosia-end - Respritening
 
 - type: entity
   parent: [ BaseWall, StructureHealthWallStrong ]
@@ -914,27 +964,29 @@
   - type: IconSmooth
     key: walls-shuttle
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    - !type:CornerSpriteSmoothing # Carpmosia-edit - Respritening
       mask: [ walls-shuttle ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #altMask:
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-plastitanium
+      #- walls-material
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
   - type: Appearance
   - type: GenericVisualizer
@@ -995,28 +1047,30 @@
   - type: IconSmooth
     key: walls
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    - !type:CornerSpriteSmoothing # Carpmosia-edit - Respritening
       mask: [ walls ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #altMask:
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      #- walls-material
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
 
 - type: entity
@@ -1037,6 +1091,14 @@
       - *ChangeNodeGirder
       - *SoundMetalSlam
       - *SpawnSteel
+  # Carpmosia-start - Respritening
+  - type: IconSmooth
+    key: walls
+    states:
+    - !type:DiagonalPlusSpriteSmoothing
+      mask: [ walls ]
+      base: state
+  # Carpmosia-end - Respritening
 
 - type: entity
   parent: WallSolid
@@ -1100,27 +1162,29 @@
   - type: IconSmooth
     key: walls-exo
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    - !type:CornerSpriteSmoothing # Carpmosia-edit - Respritening
       mask: [ walls-exo ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-shuttle
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #altMask:
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-shuttle
+      #- walls-plastitanium
+      #- walls-material
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
   - type: Construction
     graph: Girder
@@ -1168,27 +1232,29 @@
   - type: IconSmooth
     key: walls-exo
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    - !type:CornerSpriteSmoothing # Carpmosia-edit - Respritening
       mask: [ walls-exo ]
-      altMask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-shuttle
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #altMask:
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-shuttle
+      #- walls-plastitanium
+      #- walls-material
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
   - type: Construction
     graph: Girder
@@ -1206,12 +1272,14 @@
   - type: IconSmooth
     key: walls-exo-borg
     states:
-    - !type:CardinalCornerSpriteSmoothing
+    - !type:CornerSpriteSmoothing # Carpmosia-edit - Respritening
       mask: [ walls-exo-borg ]
-      altMask:
-      - windows-exo-borg
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #altMask:
+      #- windows-exo-borg
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
 
 - type: entity
@@ -1233,9 +1301,11 @@
     - !type:DiagonalSpriteSmoothing
       mask:
       - walls-exo-borg
-      - windows-exo-borg
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- windows-exo-borg
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: state
 
 - type: entity
@@ -1277,25 +1347,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: uranium
   - type: RadiationBlocker
     resistance: 6
@@ -1334,25 +1408,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wood
 
 - type: entity
@@ -1389,25 +1467,29 @@
     states:
     - !type:CornerSpriteSmoothing
       mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
+      # Carpmosia-start - Respritening
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      # Carpmosia-end - Respritening
       - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: wall
   - type: Construction
     graph: WebStructures
@@ -1431,29 +1513,31 @@
       - *SoundMetalSlam
       - *SpawnGirder
   - type: IconSmooth
-    key: walls
+    key: walls-mining # Carpmosia-edit - Respritening
     states:
     - !type:CornerSpriteSmoothing
-      mask:
-      - windows
-      - windows-reinf
-      - windows-tinted
-      - windows-plasma
-      - windows-plasma-reinf
-      - windows-uranium
-      - windows-uranium-reinf
-      - windows-exo
-      - windows-shuttle
-      - windows-plastitanium
-      - windows-regal
-      - walls-exo
-      - walls-shuttle
-      - walls-plastitanium
-      - walls-material
-      - walls-marble
-      - walls
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      mask: [ walls-mining ]
+      #- windows
+      #- windows-reinf
+      #- windows-tinted
+      #- windows-plasma
+      #- windows-plasma-reinf
+      #- windows-uranium
+      #- windows-uranium-reinf
+      #- windows-exo
+      #- windows-shuttle
+      #- windows-plastitanium
+      #- windows-regal
+      #- walls-exo
+      #- walls-shuttle
+      #- walls-plastitanium
+      #- walls-material
+      #- walls-marble
+      #- walls
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: mining
   - type: Appearance
 
@@ -1476,6 +1560,14 @@
       behaviors:
       - *SpawnGirder
       - *SoundMetalSlam
+  # Carpmosia-start - Respritening
+  - type: IconSmooth
+    key: walls-mining
+    states:
+    - !type:DiagonalSpriteSmoothing # These don't actually do any smoothing but they do have the state there
+      mask: [ walls-mining ]
+      base: state
+  # Carpmosia-end - Respritening
 
 # Mime
 
@@ -1633,8 +1725,10 @@
     - !type:CornerSpriteSmoothing
       mask:
       - cards
-      - grilles
-      - doors
+      # Carpmosia-start - Respritening
+      #- grilles
+      #- doors
+      # Carpmosia-end - Respritening
       base: card
   - type: Occluder
   - type: BlockWeather
