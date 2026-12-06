@@ -25,6 +25,8 @@
         Base: alive
       Dead:
         Base: dead
+  - type: NameIdentifier
+    group: AdjectivePrefix
   - type: Butcherable
     spawned:
     - id: FoodMeat

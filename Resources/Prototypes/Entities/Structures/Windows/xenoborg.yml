@@ -1,14 +1,19 @@
 - type: entity
   id: XenoborgWindow
   parent: PlastitaniumWindow
-  name: xenoborg window
+  name: mechadermis window
   components:
   - type: Sprite
     drawdepth: WallTops
-    sprite: Structures/Windows/xenoborg.rsi
+    sprite: Structures/Windows/exo-resin-borg.rsi
   - type: Icon
-    sprite: Structures/Windows/xenoborg.rsi
+    sprite: Structures/Windows/exo-resin-borg.rsi
     state: full
   - type: IconSmooth
-    key: windows
-    base: xenoborg
+    key: windows-exo-borg
+    states:
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
+      mask: [ windows-exo-borg ]
+    # Carpmosia-end - Respritening
+      base: window

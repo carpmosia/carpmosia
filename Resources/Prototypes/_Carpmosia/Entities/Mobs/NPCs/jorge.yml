@@ -48,6 +48,19 @@
       - !type:EvenHealthChange
         damage:
           Brute: -0.15
+    - reagents: [ Holywater ]
+      methods: [ Touch ]
+      effects:
+      - !type:EvenHealthChange
+        damage:
+          Brute: -0.25
+      - !type:HealthChange # TODO: Replace these with an even heal when those support any damage types
+        damage:
+          types:
+            Poison: -0.05
+            Heat: -0.05
+            Cold: -0.05
+            Shock: -0.05
     - reagents: [ Blood ]
       methods: [ Touch ]
       effects:

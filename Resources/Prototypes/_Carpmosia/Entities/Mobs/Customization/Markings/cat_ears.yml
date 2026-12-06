@@ -8,16 +8,14 @@
         !type:CategoryColoring
           category: Hair
       fallbackTypes:
-      - !type:SkinColoring
-    layers:
-      basic_inner:
-        type:
-          !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: basic_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: basic_inner
+    coloring:
+      type: !type:SkinColoring {}
 
 - type: marking
   id: CatEarsCurled
@@ -25,20 +23,17 @@
   groupWhitelist: [Human, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
-      - !type:SkinColoring
-    layers:
-      curled_inner:
-        type:
-          !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: curled_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: curled_inner
+    coloring:
+      type: !type:SkinColoring {}
 
 - type: marking
   id: CatEarsDroopy
@@ -46,20 +41,17 @@
   groupWhitelist: [Human, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
-      - !type:SkinColoring
-    layers:
-      droopy_inner:
-        type:
-          !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: droopy_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: droopy_inner
+    coloring:
+      type: !type:SkinColoring {}
 
 - type: marking
   id: CatEarsFuzzy
@@ -67,20 +59,18 @@
   groupWhitelist: [Human, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
-      - !type:SkinColoring
+      - !type:SkinColoring {}
     layers:
-      fuzzy_inner:
-        type:
-          !type:SkinColoring
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: basic_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: fuzzy_inner
+    coloring:
+      type: !type:SkinColoring {}
 
 - type: marking
   id: CatEarsStubby
@@ -88,20 +78,17 @@
   groupWhitelist: [Human, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
-      - !type:SkinColoring
-    layers:
-      stubby_inner:
-        type:
-          !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: stubby_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: stubby_inner
+    coloring:
+      type: !type:SkinColoring {}
 
 - type: marking
   id: CatEarsTall
@@ -109,20 +96,17 @@
   groupWhitelist: [Human, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
-      - !type:SkinColoring
-    layers:
-      tall_inner:
-        type:
-          !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: tall_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: tall_inner
+    coloring:
+      type: !type:SkinColoring {}
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: tall_fuzz
 
@@ -132,20 +116,17 @@
   groupWhitelist: [Human, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
-      - !type:SkinColoring
-    layers:
-      torn_inner:
-        type:
-          !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: torn_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: torn_inner
+    coloring:
+      type: !type:SkinColoring {}
 
 - type: marking
   id: CatEarsWide
@@ -153,17 +134,14 @@
   groupWhitelist: [Human, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
-      - !type:SkinColoring
-    layers:
-      wide_inner:
-        type:
-          !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: wide_outer
   - sprite: _Carpmosia/Mobs/Customization/cat_ears.rsi
     state: wide_inner
+    coloring:
+      type: !type:SkinColoring {}

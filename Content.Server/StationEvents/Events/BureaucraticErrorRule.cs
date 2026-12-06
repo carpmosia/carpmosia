@@ -1,43 +1,46 @@
 using System.Linq;
-using Content.Server.Station.Components;
 using Content.Server.Station.Systems;
 using Content.Server.StationEvents.Components;
-﻿using Content.Shared.GameTicking.Components;
-using Content.Shared.Roles;
+using Content.Shared.GameTicking.Components;
+using Content.Shared.Station.Components;
 using JetBrains.Annotations;
 using Robust.Shared.Random;
 
 namespace Content.Server.StationEvents.Events;
 
+/// <summary>
+/// Handler for events that alter job slots for a station.
+/// </summary>
+/// <seealso cref="BureaucraticErrorRuleComponent"/>
 [UsedImplicitly]
 public sealed partial class BureaucraticErrorRule : StationEventSystem<BureaucraticErrorRuleComponent>
 {
-    [Dependency] private StationJobsSystem _stationJobs = default!;
+    [Dependency] private ServerStationJobsSystem _stationJobs = default!;
 
-    protected override void Started(EntityUid uid, BureaucraticErrorRuleComponent component, GameRuleComponent gameRule, GameRuleStartedEvent args)
+    protected override void Started(Entity<BureaucraticErrorRuleComponent, GameRuleComponent> ent, ref GameRuleStartedEvent args)
     {
-        base.Started(uid, component, gameRule, args);
+        base.Started(ent, ref args);
 
-        if (!TryGetRandomStation(out var chosenStation, HasComp<StationJobsComponent>))
+        if (!Station.TryGetRandomStation<StationEventEligibleComponent>(out var chosenStation, HasComp<StationJobsComponent>))
             return;
 
         var jobList = _stationJobs.GetJobs(chosenStation.Value).Keys.ToList();
 
-        foreach(var job in component.IgnoredJobs)
+        foreach (var job in ent.Comp1.IgnoredJobs)
             jobList.Remove(job);
 
         if (jobList.Count == 0)
             return;
 
         // Carpmosia-start - Less annoying bureaucratic error
-        var lower = (int) (jobList.Count * 0.20);
-        var upper = (int) (jobList.Count * 0.30);
+        var lower = (int)(jobList.Count * ent.Comp1.ProportionOfJobsToAdjust.Min);
+        var upper = (int)(jobList.Count * ent.Comp1.ProportionOfJobsToAdjust.Max);
         // Changing every role is maybe a bit too chaotic so instead change 20-30% of them.
         var num = RobustRandom.Next(lower, upper);
 
         // Low chance to completely change up the late-join landscape by closing all positions except infinite slots.
         // Lower chance than the /tg/ equivalent of this event.
-        if (RobustRandom.Prob(0.25f))
+        if (RobustRandom.Prob(ent.Comp1.CloseAllButOneChance))
         {
             for (var i = 0; i < num; i++)
             {
@@ -59,7 +62,7 @@ public sealed partial class BureaucraticErrorRule : StationEventSystem<Bureaucra
                 if (_stationJobs.IsJobUnlimited(chosenStation.Value, chosenJob))
                     continue;
 
-                _stationJobs.TryAdjustJobSlot(chosenStation.Value, chosenJob, RobustRandom.Next(-3, 6), clamp: true);
+                _stationJobs.TryAdjustJobSlot(chosenStation.Value, chosenJob, ent.Comp1.JobSlotAdjustment.Next(RobustRandom), clamp: true);
             }
         }
     }
