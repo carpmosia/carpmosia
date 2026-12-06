@@ -127,17 +127,9 @@
   parent: MobBaseDwoth
   id: MobDwoth
   components:
-  - type: Clumsy
-    gunShootFailDamage:
-      types:
-        Blunt: 3
-        Piercing: 4
-        Heat: 5
-    catchingFailDamage:
-      types:
-        Blunt: 1
-    clumsySound:
-      path: /Audio/Voice/Moth/moth_scream.ogg
+  - type: PermanentStatusEffects
+    statusEffects:
+    - StatusEffectClumsyDwoth
 
 - type: entity
   parent: MobBaseDwoth
