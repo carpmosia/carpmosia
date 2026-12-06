@@ -1,5 +1,4 @@
 using Robust.Shared.Serialization;
-using Content.Shared.Chemistry.Components; // Carpmosia-edit - Health analyzer bloodstream reagents
 
 namespace Content.Shared.MedicalScanner;
 
@@ -15,12 +14,10 @@ public sealed class HealthAnalyzerUiState : BoundUserInterfaceState
     public bool ScanMode;
     public bool Bleeding;
     public bool Unrevivable;
-    public readonly Solution? BloodType; // Carpmosia-edit - Health analyzer bloodstream reagents
-    public readonly Solution? BloodSolution; // Carpmosia-edit - Health analyzer bloodstream reagents
 
     public HealthAnalyzerUiState() {}
 
-    public HealthAnalyzerUiState(NetEntity? targetEntity, float temperature, float bloodLevel, bool scanMode, bool bleeding, bool unrevivable, Solution? bloodType, Solution? bloodSolution) // Carpmosia-edit - Health analyzer bloodstream reagents
+    public HealthAnalyzerUiState(NetEntity? targetEntity, float temperature, float bloodLevel, bool scanMode, bool bleeding, bool unrevivable)
     {
         TargetEntity = targetEntity;
         Temperature = temperature;
@@ -28,7 +25,5 @@ public sealed class HealthAnalyzerUiState : BoundUserInterfaceState
         ScanMode = scanMode;
         Bleeding = bleeding;
         Unrevivable = unrevivable;
-        BloodType = bloodType; // Carpmosia-edit - Health analyzer bloodstream reagents
-        BloodSolution = bloodSolution; // Carpmosia-edit - Health analyzer bloodstream reagents
     }
 }

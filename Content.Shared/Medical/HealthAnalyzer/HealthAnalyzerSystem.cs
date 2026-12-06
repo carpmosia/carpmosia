@@ -1,6 +1,5 @@
 using Content.Shared.Body.Components;
 using Content.Shared.Body.Systems;
-using Content.Shared.Chemistry.Components; // Carpmosia-edit - Health analyzer bloodstream reagents
 using Content.Shared.Chemistry.EntitySystems;
 using Content.Shared.Damage.Components;
 using Content.Shared.DoAfter;
@@ -189,15 +188,12 @@ public abstract partial class HealthAnalyzerSystem : EntitySystem
         var bloodAmount = float.NaN;
         var bleeding = false;
         var unrevivable = false;
-        Solution? bloodType = null; // Carpmosia-edit - Health analyzer bloodstream reagents
-        Solution? bloodSolution = null; // Carpmosia-edit - Health analyzer bloodstream reagents
 
         if (_bloodstreamQuery.TryComp(entity, out var bloodstream) &&
-            _solutionContainer.ResolveSolution(entity, bloodstream.BloodSolutionName, ref bloodstream.BloodSolution, out bloodSolution)) // Carpmosia-edit - Health analyzer bloodstream reagents
+            _solutionContainer.ResolveSolution(entity, bloodstream.BloodSolutionName, ref bloodstream.BloodSolution, out _))
         {
             bloodAmount = _bloodstream.GetBloodLevel(entity);
             bleeding = bloodstream.BleedAmount > 0;
-            bloodType = bloodstream.BloodReferenceSolution; // Carpmosia-edit - Health analyzer bloodstream reagents
         }
 
         if (_unrevivableQuery.TryComp(entity, out var unrevivableComp) && unrevivableComp.Analyzable)
@@ -209,11 +205,7 @@ public abstract partial class HealthAnalyzerSystem : EntitySystem
             bloodAmount,
             scanMode,
             bleeding,
-            // Carpmosia-start - Health analyzer bloodstream reagents
-            unrevivable,
-            bloodType,
-            bloodSolution
-            // Carpmosia-end - Health analyzer bloodstream reagents
+            unrevivable
         );
     }
 
