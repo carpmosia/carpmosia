@@ -19,7 +19,7 @@
     group: Dwoth
   - type: Speech
     speechVerb: Moth
-    allowedEmotes: ['Chitter', 'Squeak', 'Flap']
+    allowedEmotes: [ 'Chitter', 'Squeak', 'Flap' ]
   - type: Deathgasp
     prototype: DefaultDeathgasp
   - type: MothAccent
@@ -69,23 +69,23 @@
   - type: Sprite
     drawdepth: Mobs
     layers:
-    - map: ["enum.DamageStateVisualLayers.Base"]
+    - map: [ "enum.DamageStateVisualLayers.Base" ]
       sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
       state: dwoth
-    - map: ["overlay-none"]
+    - map: [ "overlay-none" ]
       sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
       state: overlay-none
-    - map: ["overlay-eyes"]
+    - map: [ "overlay-eyes" ]
       sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
       state: overlay-eyes
-    - map: ["overlay-wings"]
+    - map: [ "overlay-wings" ]
       sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
       state: overlay-wings
-    - map: ["overlay-floof"]
+    - map: [ "overlay-floof" ]
       sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
       state: overlay-floof
     - map: [ "jumpsuit" ]
-    - map: ["enum.HumanoidVisualLayers.Handcuffs"]
+    - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
       color: "#ffffff"
       sprite: Objects/Misc/handcuffs.rsi
     - map: [ "ears" ]
