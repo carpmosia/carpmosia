@@ -27,6 +27,7 @@
 ## Breaking changes
 <!-- List any breaking changes, including namespaces, public class/method/field changes,
        prototype renames, and provide instructions for fixing them. -->
+<!-- If there are no breaking changes, do not include anything in this section. -->
 
 ## Changelog
 :cl: <!-- DO NOT REMOVE THIS LINE UNLESS THERE IS NO CHANGELOG -->

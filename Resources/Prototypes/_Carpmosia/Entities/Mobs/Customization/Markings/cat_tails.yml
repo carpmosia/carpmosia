@@ -4,13 +4,12 @@
   groupWhitelist: [Human, Vulpkanin, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
       - !type:CategoryColoring
         category: FacialHair
-      - !type:SkinColoring
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_tails.rsi
     state: basic_tail_tip
@@ -25,17 +24,11 @@
   groupWhitelist: [Human, Vulpkanin, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
       - !type:CategoryColoring
         category: FacialHair
-    layers:
-      basic_bow:
-        type:
-          !type:SimpleColoring
-            color: "#FFFFFF"
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_tails.rsi
     state: basic_tail_tip
@@ -45,6 +38,9 @@
     state: basic_tail_stripes_odd
   - sprite: _Carpmosia/Mobs/Customization/cat_tails.rsi
     state: basic_bow
+    coloring:
+      type: !type:SimpleColoring
+        color: "#FFFFFF"
 
 - type: marking
   id: CatTailBasicWithBell
@@ -52,18 +48,12 @@
   groupWhitelist: [Human, Vulpkanin, Tajaran]
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
       - !type:CategoryColoring
         category: FacialHair
-      - !type:SkinColoring
-    layers:
-      basic_bell:
-        type:
-          !type:SimpleColoring
-            color: "#FFFFFF"
+      - !type:SkinColoring {}
   sprites:
   - sprite: _Carpmosia/Mobs/Customization/cat_tails.rsi
     state: basic_tail_tip
@@ -73,27 +63,20 @@
     state: basic_tail_stripes_odd
   - sprite: _Carpmosia/Mobs/Customization/cat_tails.rsi
     state: basic_bell
+    coloring:
+      type: !type:SimpleColoring
+        color: "#FFFFFF"
 
 - type: marking
   id: CatTailBasicWithBowAndBell
   coloring:
     default:
-      type:
-        !type:CategoryColoring
-          category: Hair
+      type: !type:CategoryColoring
+        category: Hair
       fallbackTypes:
       - !type:CategoryColoring
         category: FacialHair
-      - !type:SkinColoring
-    layers:
-      basic_bow:
-        type:
-          !type:SimpleColoring
-            color: "#FFFFFF"
-      basic_bell:
-        type:
-          !type:SimpleColoring
-            color: "#FFFFFF"
+      - !type:SkinColoring {}
   bodyPart: Tail
   groupWhitelist: [Human, Vulpkanin, Tajaran]
   sprites:
@@ -105,8 +88,14 @@
     state: basic_tail_stripes_odd
   - sprite: _Carpmosia/Mobs/Customization/cat_tails.rsi
     state: basic_bow
+    coloring:
+      type: !type:SimpleColoring
+        color: "#FFFFFF"
   - sprite: _Carpmosia/Mobs/Customization/cat_tails.rsi
     state: basic_bell
+    coloring:
+      type: !type:SimpleColoring
+        color: "#FFFFFF"
 
 # Animated
 - type: marking

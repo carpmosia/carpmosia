@@ -30,3 +30,11 @@
   components:
   - type: Sprite
     sprite: _Carpmosia/Structures/Doors/Airlocks/Glass/cargo-logistics.rsi
+
+- type: entity
+  parent: AirlockGlass
+  id: AirlockServiceGlass
+  suffix: Service
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Doors/Airlocks/Glass/service-base.rsi

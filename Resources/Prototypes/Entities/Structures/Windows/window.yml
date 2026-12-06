@@ -48,8 +48,13 @@
     fx: EffectRCDDeconstruct4
   - type: Airtight
   - type: IconSmooth
-    key: window_glass # Carpmosia-edit - Respritening
-    base: window
+    key: windows
+    states:
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
+      mask: [ windows ]
+    # Carpmosia-end - Respritening
+      base: window
   # - type: PlacementReplacement # Carpmosia-edit - Better diagonals
   #   key: walls # Carpmosia-edit - Better diagonals
   - type: InteractionPopup
@@ -111,7 +116,13 @@
   - type: Icon
     sprite: Structures/Windows/window-tinted.rsi
   - type: IconSmooth
-    base: twindow
+    key: windows-tinted
+    states:
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing # <--
+      mask: [ windows-tinted ]
+    # Carpmosia-end - Respritening
+      base: window
   - type: Construction
     graph: Window
     node: tintedWindow
@@ -314,15 +325,19 @@
   components:
   - type: Sprite
     sprite: Structures/Windows/window-base-diagonal.rsi
-    state: state0
   - type: Tag
     tags:
     - Diagonal
     - Window
   - type: IconSmooth
-    mode: DiagonalPlus # Carpmosia-edit - Better diagonals
-    key: window_glass # Carpmosia-edit - Respritening
-    base: state
+    states:
+    # Carpmosia-start - Respritening
+    - !type:DiagonalPlusSpriteSmoothing
+      mask:
+      - windows
+      - windows-reinf
+    # Carpmosia-start - Respritening
+      base: state
   - type: Icon
     sprite: Structures/Windows/window-base-diagonal.rsi
     state: state0

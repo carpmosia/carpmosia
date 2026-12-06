@@ -32,8 +32,13 @@
             min: 1
             max: 2
   - type: IconSmooth
-    key: window_glass # Carpmosia-edit - Respritening
-    base: rwindow
+    key: windows # Carpmosia-edit - Respritening
+    states:
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
+      mask: [ windows ]
+    # Carpmosia-end - Respritening
+      base: window
   - type: Construction
     graph: Window
     node: reinforcedWindow
@@ -131,15 +136,17 @@
   components:
   - type: Sprite
     sprite: Structures/Windows/window-base-diagonal-reinf.rsi
-    state: state0
   - type: Tag
     tags:
     - Diagonal
     - Window
   - type: IconSmooth
-    mode: DiagonalPlus # Carpmosia-edit - Better diagonals
-    key: window_glass # Carpmosia-edit - Respritening
-    base: state
+    states:
+    # Carpmosia-start - Respritening
+    - !type:DiagonalPlusSpriteSmoothing
+      mask: [ windows ]
+    # Carpmosia-end - Respritening
+      base: state
   - type: Icon
     sprite: Structures/Windows/window-base-diagonal-reinf.rsi
     state: state0

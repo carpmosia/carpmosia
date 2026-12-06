@@ -25,8 +25,13 @@
             min: 1
             max: 2
   - type: IconSmooth
-    key: window_plasma # Carpmosia-edit - Respritening
-    base: pwindow
+    key: windows-plasma
+    states:
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
+      mask: [ windows-plasma ]
+    # Carpmosia-end - Respritening
+      base: window
   - type: Construction
     graph: Window
     node: plasmaWindow
@@ -128,15 +133,17 @@
   - type: Sprite
     drawdepth: WallTops
     sprite: Structures/Windows/window-diagonal-plasma.rsi
-    state: state0
   - type: Tag
     tags:
     - Diagonal
     - Window
   - type: IconSmooth
-    mode: DiagonalPlus # Carpmosia-edit - Better diagonals
-    key: window_plasma # Carpmosia-edit - Respritening
-    base: state
+    states:
+    # Carpmosia-start - Respritening
+    - !type:DiagonalPlusSpriteSmoothing
+      mask: [ windows-plasma ]
+    # Carpmosia-end - Respritening
+      base: state
   - type: Icon
     sprite: Structures/Windows/window-diagonal-plasma.rsi
     state: state0
