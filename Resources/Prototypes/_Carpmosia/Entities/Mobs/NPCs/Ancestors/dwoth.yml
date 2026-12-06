@@ -70,19 +70,19 @@
     drawdepth: Mobs
     layers:
     - map: [ "enum.DamageStateVisualLayers.Base" ]
-      sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
+      sprite: _Carpmosia/Mobs/Animals/Ancestors/shortwings.rsi
       state: dwoth
     - map: [ "overlay-none" ]
-      sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
+      sprite: _Carpmosia/Mobs/Animals/Ancestors/shortwings.rsi
       state: overlay-none
     - map: [ "overlay-eyes" ]
-      sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
+      sprite: _Carpmosia/Mobs/Animals/Ancestors/shortwings.rsi
       state: overlay-eyes
     - map: [ "overlay-wings" ]
-      sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
+      sprite: _Carpmosia/Mobs/Animals/Ancestors/shortwings.rsi
       state: overlay-wings
     - map: [ "overlay-floof" ]
-      sprite: _Carpmosia/Mobs/Animals/shortwings.rsi
+      sprite: _Carpmosia/Mobs/Animals/Ancestors/shortwings.rsi
       state: overlay-floof
     - map: [ "jumpsuit" ]
     - map: [ "enum.HumanoidVisualLayers.Handcuffs" ]
