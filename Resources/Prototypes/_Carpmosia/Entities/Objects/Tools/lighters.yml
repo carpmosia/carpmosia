@@ -2,16 +2,13 @@
   parent: BaseBrandedLighter
   id: CarpLighter
   name: carp lighter
-  description: For the carp that wishes to be a dragon when it grows up. Click the fin in to light the flame.
+  description: For the carp that wishes to be a dragon when it grows up. Click in the fin to light the flame.
   components:
   - type: Sprite
     sprite: _Carpmosia/Objects/Tools/Lighters/carp.rsi
     layers:
     - state: icon
       map: ["base"]
-    # - state: top
-    #   map: ["top"]
-    #   visible: false
     - state: open
       map: ["open"]
       visible: false
