@@ -1,5 +1,5 @@
 - type: loadoutEffectGroup
-  id: PlushieArachind
+  id: PlushieArachnid
   effects:
   - !type:JobRequirementLoadoutEffect
     requirement: !type:DepartmentTimeRequirement
@@ -10,20 +10,20 @@
       time: 5h
 
 - type: loadout
-  id: PlushieArachind
+  id: PlushieArachnid
   effects:
   - !type:GroupLoadoutEffect
-    proto: PlushieArachind
+    proto: PlushieArachnid
   storage:
     back:
-    - PlushieArachind
+    - PlushieArachnid
   groupBy: "plushies"
 
 - type: loadout
-  id: HatPlushieArachind
+  id: HatPlushieArachnid
   effects:
   - !type:GroupLoadoutEffect
-    proto: PlushieArachind
+    proto: PlushieArachnid
   equipment:
-    head: PlushieArachind
+    head: PlushieArachnid
   groupBy: "plushies"

@@ -51,6 +51,14 @@
     pylons:
     - Door
     - Firelock
+  - type: IconSmooth
+    key: windows-plastitanium
+    states:
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
+      mask: [ windows-plastitanium ]
+    # Carpmosia-end - Respritening
+      base: window
 
 - type: entity
   id: PlastitaniumWindowSquareBase
@@ -64,9 +72,6 @@
   - type: Icon
     sprite: Structures/Windows/window-plastitanium.rsi
     state: full
-  - type: IconSmooth
-    key: window_plastitanium # Carpmosia-edit - Respritening
-    base: ptwindow
   - type: Airtight
   - type: Fixtures
     fixtures:
@@ -136,7 +141,6 @@
   - type: Sprite
     drawdepth: WallTops
     sprite: Structures/Windows/window-diagonal-plastitanium.rsi
-    state: state0
   - type: Tag
     tags:
     - Diagonal
@@ -145,9 +149,17 @@
     sprite: Structures/Windows/window-diagonal-plastitanium.rsi
     state: state0
   - type: IconSmooth
-    mode: DiagonalPlus # Carpmosia-edit - Better diagonals
-    key: window_plastitanium # Carpmosia-edit - Respritening
-    base: state
+    states:
+    - !type:DiagonalSpriteSmoothing
+      # Carpmosia-start - Respritening // Actually just a mask fix since diagonal masks are fucked up
+      mask: [ windows-plastitanium ]
+      #- walls
+      #- windows
+      #- grilles
+      #- marble
+      #- doors
+      # Carpmosia-end - Respritening
+      base: state
   - type: Fixtures
     fixtures:
       fix1:

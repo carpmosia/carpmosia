@@ -1,5 +1,6 @@
 # Tail Markings
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailFennec
   # Carpmosia-start - more tails for everyone
   coloring:
@@ -21,6 +22,7 @@
       state: fennec-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailFluffy
   # Carpmosia-start - more tails for everyone
   coloring:
@@ -42,6 +44,7 @@
       state: fluffy-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailHusky
   # Carpmosia-start - more tails for everyone
   coloring:
@@ -65,6 +68,7 @@
       state: husky-outer
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailLong
   # Carpmosia-start - more tails for everyone
   coloring:
@@ -86,6 +90,7 @@
       state: long-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailVulp
   # Carpmosia-start - more tails for everyone
   coloring:
@@ -107,6 +112,7 @@
       state: vulp-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailVulpFade
   # Carpmosia-start - more tails for everyone
   coloring:
@@ -128,6 +134,7 @@
       state: vulp-fade
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailCoyote
   # Carpmosia-start - more tails for everyone
   coloring:
@@ -148,6 +155,7 @@
 
 # Animated
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailFennecAnimated
   bodyPart: Tail
   groupWhitelist: []
@@ -158,6 +166,7 @@
     state: fennec-wagging-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailFluffyAnimated
   bodyPart: Tail
   groupWhitelist: []
@@ -168,6 +177,7 @@
     state: fluffy-wagging-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailHuskyAnimated
   bodyPart: Tail
   groupWhitelist: []
@@ -180,6 +190,7 @@
     state: husky-wagging-outer
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailLongAnimated
   bodyPart: Tail
   groupWhitelist: []
@@ -190,6 +201,7 @@
     state: long-wagging-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailVulpAnimated
   bodyPart: Tail
   groupWhitelist: []
@@ -200,6 +212,7 @@
     state: vulp-wagging-tip
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailVulpFadeAnimated
   bodyPart: Tail
   groupWhitelist: []
@@ -210,6 +223,7 @@
     state: vulp-wagging-fade
 
 - type: marking
+  parent: [ VulpBaseMarkingClamped ]
   id: VulpTailCoyoteAnimated
   bodyPart: Tail
   groupWhitelist: []

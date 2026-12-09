@@ -145,11 +145,11 @@
       Flammable: [ Touch ]
       Extinguish: [ Touch ]
     reactions:
-    - reagents: [ Water, SpaceCleaner ]
+    - reagents: [ Water, Holywater, SpaceCleaner ]
       methods: [ Touch ]
       effects:
       - !type:WashCreamPie
-    - reagents: [ Water ]
+    - reagents: [ Water, Holywater ]
       methods: [ Touch ]
       effects:
       - !type:HealthChange
@@ -178,7 +178,7 @@
   parent: OrganBaseOrganic
   id: OrganSlimePerson
   abstract: true
-  suffix: slime person
+  suffix: slime # Carpmosia-edit - Remove people
 
 - type: entity
   id: OrganSlimePersonMetabolizer
@@ -270,6 +270,9 @@
   - type: VisualOrgan
     data:
       sprite: Mobs/Customization/eyes.rsi
+  - type: EyeBlinking
+    eyelidsSprite: /Textures/Mobs/Species/Human/parts.rsi
+  - type: Appearance
 
 - type: entity
   parent: [ OrganBaseLungs, OrganSlimePersonInternal, OrganSlimePersonMetabolizer ]

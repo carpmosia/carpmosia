@@ -28,8 +28,13 @@
             min: 1
             max: 2
   - type: IconSmooth
-    key: window_uranium # Carpmosia-edit - Respritening
-    base: ruwindow
+    key: windows-uranium # Carpmosia-edit - Respritening
+    states:
+    # Carpmosia-start - Respritening
+    - !type:CornerSpriteSmoothing
+      mask: [ windows-uranium ]
+    # Carpmosia-end - Respritening
+      base: window
   - type: Construction
     graph: Window
     node: reinforcedUraniumWindow
@@ -133,15 +138,17 @@
   - type: Sprite
     drawdepth: WallTops
     sprite: Structures/Windows/window-diagonal-uranium-reinf.rsi
-    state: state0
   - type: Tag
     tags:
     - Diagonal
     - Window
   - type: IconSmooth
-    mode: DiagonalPlus # Carpmosia-edit - Better diagonals
-    key: window_uranium # Carpmosia-edit - Respritening
-    base: state
+    states:
+    # Carpmosia-start - Respritening
+    - !type:DiagonalPlusSpriteSmoothing
+      mask: [ windows-uranium ]
+    # Carpmosia-end - Respritening
+      base: state
   - type: Icon
     sprite: Structures/Windows/window-diagonal-uranium-reinf.rsi
     state: state0

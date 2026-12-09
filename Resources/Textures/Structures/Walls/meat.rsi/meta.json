@@ -1,15 +1,12 @@
 {
     "version": 1,
-    "license": "CC-BY-SA-3.0",
-    "copyright": "By AftrLite (GitHub). Based on the anywall format by 20nypercent and rye-rice (GitHub).",
     "size": {
         "x": 32,
         "y": 32
     },
+    "license": "CC0-1.0",
+    "copyright": "Created by EmoGarbage404 (github) for Space Station 14",
     "states": [
-        {
-            "name": "full"
-        },
         {
             "name": "meat0",
             "directions": 4
@@ -41,6 +38,9 @@
         {
             "name": "meat7",
             "directions": 4
+        },
+        {
+            "name": "full"
         }
     ]
 }

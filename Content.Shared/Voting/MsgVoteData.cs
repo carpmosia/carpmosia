@@ -37,7 +37,9 @@ namespace Content.Shared.Voting
             DisplayVotes = buffer.ReadBoolean();
             TargetEntity = buffer.ReadVariableInt32();
 
-            Options = new (ushort votes, string name, string? icon, EntProtoId? preview)[buffer.ReadByte()]; // Carpmosia-edit - Better map vote
+            var length = buffer.ReadByte();
+            buffer.AssertAtLeastSize(length * (sizeof(short) + NetMessageExt.MinSizeOfString));
+            Options = new (ushort votes, string name, string? icon, EntProtoId? preview)[length]; // Carpmosia-edit - Better map vote
             for (var i = 0; i < Options.Length; i++)
             {
                 Options[i] = (buffer.ReadUInt16(), buffer.ReadString(), buffer.ReadBoolean() ? buffer.ReadString() : null, buffer.ReadBoolean() ? buffer.ReadString() : null); // Carpmosia-edit - Better map vote

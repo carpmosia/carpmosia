@@ -38,8 +38,14 @@
     - ChemDispensable
 
 - type: entity
-  parent: Jug
+  parent: [ Jug, SolLargePunctTranex ] # Carpmosia-edit - Closable Jugs
   id: JugPunctTranex
+
+# Carpmosia-start - Closable Jugs
+- type: entity
+  abstract: true
+  id: SolLargePunctTranex
+# Carpmosia-end - Closable Jugs
   suffix: punct & tranex
   components:
   - type: Label
@@ -53,8 +59,14 @@
         Quantity: 48
 
 - type: entity
-  parent: Jug
+  parent: [ Jug, SolLargePyraDerma ] # Carpmosia-edit - Closable Jugs
   id: JugPyraDerma
+
+# Carpmosia-start - Closable Jugs
+- type: entity
+  abstract: true
+  id: SolLargePyraDerma
+# Carpmosia-end - Closable Jugs
   suffix: pyra & derma
   components:
   - type: Label
@@ -68,8 +80,14 @@
         Quantity: 180
 
 - type: entity
-  parent: Jug
+  parent: [ Jug, SolLargeDexPlusSaline ] # Carpmosia-edit - Closable Jugs
   id: JugDexPlusSaline
+
+# Carpmosia-start - Closable Jugs
+- type: entity
+  abstract: true
+  id: SolLargeDexPlusSaline
+# Carpmosia-end - Closable Jugs
   suffix: dex+ & saline
   components:
   - type: Label
@@ -83,8 +101,14 @@
         Quantity: 120
 
 - type: entity
-  parent: Jug
+  parent: [ Jug, SolLargeTrico ] # Carpmosia-edit - Closable Jugs
   id: JugTrico
+
+# Carpmosia-start - Closable Jugs
+- type: entity
+  abstract: true
+  id: SolLargeTrico
+# Carpmosia-end - Closable Jugs
   suffix: tricordrazine
   components:
   - type: Label
@@ -96,8 +120,14 @@
         Quantity: 240
 
 - type: entity
-  parent: Jug
+  parent: [ Jug, SolLargeBlood ] # Carpmosia-edit - Closable Jugs
   id: JugBlood
+
+# Carpmosia-start - Closable Jugs
+- type: entity
+  abstract: true
+  id: SolLargeBlood
+# Carpmosia-end - Closable Jugs
   suffix: blood
   components:
   - type: Label
@@ -109,8 +139,14 @@
         Quantity: 240
 
 - type: entity
-  parent: Jug
+  parent: [ Jug, SolLargeWater ] # Carpmosia-edit - Closable Jugs
   id: JugWater
+
+# Carpmosia-start - Closable Jugs
+- type: entity
+  abstract: true
+  id: SolLargeWater
+# Carpmosia-end - Closable Jugs
   suffix: water
   components:
   - type: Label
