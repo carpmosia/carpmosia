@@ -27,11 +27,12 @@
 ## Breaking changes
 <!-- List any breaking changes, including namespaces, public class/method/field changes,
        prototype renames, and provide instructions for fixing them. -->
+<!-- If there are no breaking changes, do not include anything in this section. -->
 
 ## Changelog
 :cl: <!-- DO NOT REMOVE THIS LINE UNLESS THERE IS NO CHANGELOG -->
 <!-- Edit these as you may need, remove/add as many as you want -->
-- add: Added fun!
-- remove: Removed fun!
-- tweak: Changed fun!
-- fix: Fixed fun!
+- add: Crowbars now randomly spawn in maintenance lockers.
+- remove: Crowbars no longer spawn in maintenance crates.
+- tweak: Crowbar spawn rates have been increased for tool lockers.
+- fix: Crowbars no longer accidentally spawn in microwaves.

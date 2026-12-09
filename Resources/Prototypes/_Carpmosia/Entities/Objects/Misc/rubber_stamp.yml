@@ -2,6 +2,7 @@
   parent: RubberStampBase
   id: RubberStampPawesome
   name: pawesome rubber stamp
+  categories: [ DoNotMap ]
   description: Even the most serious and stern bureaucracy enjoyers feel the need to get a little silly every once in a while!
   components:
   - type: Stamp
@@ -11,3 +12,14 @@
   - type: Sprite
     sprite: _Carpmosia/Objects/Misc/stamps.rsi
     state: stamp-pawesome
+  - type: Item
+    sprite: Objects/Misc/stamps.rsi
+    inhandVisuals:
+      left:
+      - state: stamp-inhand-left
+      - state: handle-inhand-left
+        color: "#e607ae"
+      right:
+      - state: stamp-inhand-right
+      - state: handle-inhand-right
+        color: "#e607ae"

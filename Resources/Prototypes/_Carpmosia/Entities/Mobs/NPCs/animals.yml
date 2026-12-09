@@ -11,9 +11,9 @@
     mindRoles:
     - MindRoleGhostRoleTeamAntagonist
   - type: Sprite
-    sprite: _Carpmosia/Mobs/Animals/syndimothroach.rsi
+    sprite: _Carpmosia/Mobs/Animals/Insects/syndimothroach.rsi
   - type: Clothing
-    sprite: _Carpmosia/Mobs/Animals/syndimothroach.rsi
+    sprite: _Carpmosia/Mobs/Animals/Insects/syndimothroach.rsi
   - type: MobPrice
     price: 700
   - type: Tag
@@ -50,7 +50,9 @@
     heatDamageThreshold: 423
     coldDamageThreshold: 0
   - type: MovementAlwaysTouching
-  - type: PressureImmunity
+  - type: PermanentStatusEffects
+    statusEffects:
+    - StatusEffectPressureImmunity
   - type: Insulated
   - type: Respirator
     minSaturation: 5.0

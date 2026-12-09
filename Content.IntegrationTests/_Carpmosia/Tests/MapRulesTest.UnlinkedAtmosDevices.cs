@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using Content.Server.Atmos.Monitor.Components;
 using Content.Shared.Atmos.Components;
+using Content.Shared.DeviceConfigurator.Components;
 using Content.Shared.DeviceNetwork.Components;
 using Robust.Shared.Utility;
 using YamlDotNet.RepresentationModel;

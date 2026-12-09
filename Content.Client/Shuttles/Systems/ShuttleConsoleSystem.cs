@@ -24,10 +24,10 @@ namespace Content.Client.Shuttles.Systems
             shuttle.AddFunction(ContentKeyFunctions.ShuttleRotateLeft);
             shuttle.AddFunction(ContentKeyFunctions.ShuttleRotateRight);
             shuttle.AddFunction(ContentKeyFunctions.ShuttleBrake);
-            // Carpmosia-start - rotate shuttle along movement vector
+            // Carpmosia-start - Shuttle PID Steering
             shuttle.AddFunction(ContentKeyFunctions.ShuttleTowardsVector);
             shuttle.AddFunction(ContentKeyFunctions.ShuttleAgainstVector);
-            // Carpmosia-end - rotate shuttle along movement vector
+            // Carpmosia-end - Shuttle PID Steering
         }
 
         public override void Shutdown()
@@ -36,9 +36,9 @@ namespace Content.Client.Shuttles.Systems
             _input.Contexts.Remove("shuttle");
         }
 
-        protected override void HandlePilotShutdown(EntityUid uid, PilotComponent component, ComponentShutdown args)
+        protected override void HandlePilotShutdown(EntityUid uid, PilotComponent component, ref ComponentShutdown args)
         {
-            base.HandlePilotShutdown(uid, component, args);
+            base.HandlePilotShutdown(uid, component, ref args);
             if (_playerManager.LocalEntity != uid) return;
 
             _input.Contexts.SetActiveContext("human");

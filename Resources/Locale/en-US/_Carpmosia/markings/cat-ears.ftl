@@ -1,3 +1,6 @@
+marking-CatEars-ears_cat_outer = Outer ear
+marking-CatEars-ears_cat_inner = Inner ear
+
 marking-CatEarsBasic = Basic Ears
 marking-CatEarsBasic-basic_outer = Outer ear
 marking-CatEarsBasic-basic_inner = Inner ear
