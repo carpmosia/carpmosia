@@ -2,7 +2,7 @@
   id: Plasma
   mapName: 'Plasma'
   mapPath: /Maps/plasma.yml
-  minPlayers: 30
+  minPlayers: 25 # Carpmosia-edit - Carpdjusted minPlayers requirement
   maxPlayers: 65
   stations:
     Plasma:
@@ -53,7 +53,7 @@
             # Security (9)
             Warden: [ 1, 1 ]
             SecurityOfficer: [ 2, 4 ]
-            Detective: [ 1, 1 ]
+            Detective: [ 1, 2 ] # Carpmosia-edit - Readded plasma double job slots
             SecurityCadet: [ 0, 2 ]
             Lawyer: [ 0, 1 ]
             # Supply (5)
@@ -61,7 +61,7 @@
             CargoTechnician: [ 1, 2 ]
             # Civilian (3 + overflow)
             Passenger: [ -1, -1 ] # infinite, not counted
-            Clown: [ 0, 1 ]
+            Clown: [ 0, 2 ] # Carpmosia-edit - Readded plasma double job slots
             Mime: [ 0, 1 ]
             Musician: [ 0, 1 ]
             # Silicon (3)
