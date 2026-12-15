@@ -13,3 +13,19 @@
     clumsySound: *SoundKittiScream
   - type: ClumsyVaultStatusEffect
     clumsySound: *SoundKittiScream
+
+- type: entity
+  parent: [ StatusEffectClumsyAll, MobStatusEffectBase ]
+  id: StatusEffectClumsyDwoth
+  components:
+  - type: ClumsyCatchStatusEffect
+    clumsySound: &SoundMothScream
+      path: /Audio/Voice/Moth/moth_scream.ogg
+  - type: ClumsyDefibStatusEffect
+    clumsySound: *SoundMothScream
+  - type: ClumsyGunStatusEffect
+    clumsySound: *SoundMothScream
+  - type: ClumsyInjectorStatusEffect
+    clumsySound: *SoundMothScream
+  - type: ClumsyVaultStatusEffect
+    clumsySound: *SoundMothScream
