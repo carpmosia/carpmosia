@@ -321,3 +321,15 @@
   - SalvageStoreFun
   conditions:
   - !type:BuyerAccessCondition
+
+- type: listing
+  id: SalvageStoreWaterBottle
+  productEntity: DrinkMREFlask
+  cost:
+    SalvageTicket: 400
+  categories:
+  - SalvageStoreConsumables
+  conditions:
+  - !type:ListingLimitedStockCondition
+    stock: 2
+  - !type:BuyerAccessCondition
