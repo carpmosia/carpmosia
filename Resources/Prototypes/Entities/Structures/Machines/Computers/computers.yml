@@ -935,6 +935,7 @@
     stateScreen: bounty
     stateKeys: tech_key
   - type: CargoBountyConsole
+    claimAccess: Cargo # Carpmosia-edit - Cargo bookkeeping
   - type: ActivatableUI
     key: enum.CargoConsoleUiKey.Bounty
   - type: UserInterface
