@@ -1,0 +1,15 @@
+- type: entity
+  parent: BaseAction
+  id: ActionPhoneRing
+  name: Ring
+  description: Ring ring! Hello?
+  components:
+  - type: Action
+    useDelay: 2
+    checkCanInteract: false
+  - type: Sprite
+    layers:
+    - texture: Interface/Emotes/chime.png
+  - type: InstantAction
+    event: !type:EmoteActionEvent
+      emote: PhoneRing
