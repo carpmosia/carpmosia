@@ -398,6 +398,15 @@
     visualType: LargeCaution
 
 - type: entity
+  parent: StatusEffectCriticalBrainDamage
+  id: StatusEffectFatalBrainDamage
+  name: fatal brain damage
+  components:
+  - type: PopupOnAppliedStatusEffect
+    message: fatal-brain-damage-applied
+    visualType: LargeCaution
+
+- type: entity
   parent: MobStatusEffectBase
   id: StatusEffectActiveCPR
   name: ongoing CPR

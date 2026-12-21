@@ -138,6 +138,7 @@
     damageEffectThresholds:
       30: StatusEffectSevereBrainDamage
       70: StatusEffectCriticalBrainDamage
+      100: StatusEffectFatalBrainDamage
     oxygenEffectThresholds:
       0: StatusEffectBrainNoOxygen
     aliveDamageIcons:
