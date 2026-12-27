@@ -13,8 +13,8 @@
   itemDrop: FloorTileItemEighties
 
 - type: tile
-  id: FloorShowroom
   parent: BaseStationTile
+  id: FloorShowroom
   name: tiles-showroom-floor
   sprite: /Textures/_Carpmosia/Tiles/showroom.png
   itemDrop: FloorTileItemShowroom
@@ -40,7 +40,7 @@
 - type: tile
   parent: FloorCave
   id: FloorCaveDirt
-  name: tiles-cave
+  name: tiles-cave-dirt
   sprite: /Textures/_Carpmosia/Tiles/Cave/cavedirt.png
   variants: 8
   baseTurf: Space

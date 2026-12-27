@@ -212,9 +212,9 @@
 #endregion
 
 - type: entity
-  name: showroom tile
   parent: FloorTileItemBase
   id: FloorTileItemShowroom
+  name: showroom tile
   components:
   - type: Sprite
     state: showroom
@@ -245,8 +245,8 @@
 
 - type: entity
   parent: FloorTileItemBase
-  name: rock vault tile
   id: FloorTileItemRockVault
+  name: rock vault tile
   components:
   - type: Sprite
     state: rockvault

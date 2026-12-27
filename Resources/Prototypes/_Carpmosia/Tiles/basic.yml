@@ -87,8 +87,8 @@
 #region White
 
 - type: tile
-  id: FloorWhiteDiagonal
   parent: BaseStationTile
+  id: FloorWhiteDiagonal
   name: tiles-white-floor-diagonal
   sprite: /Textures/_Carpmosia/Tiles/Basic/White/white_diagonal.png
   variants: 4
@@ -97,8 +97,8 @@
   itemDrop: FloorTileItemWhiteDiagonal
 
 - type: tile
-  id: FloorWhiteDiagonalMini
   parent: BaseStationTile
+  id: FloorWhiteDiagonalMini
   name: tiles-white-floor-diagonal-mini
   sprite: /Textures/_Carpmosia/Tiles/Basic/White/white_diagonal_mini.png
   variants: 4
@@ -107,8 +107,8 @@
   itemDrop: FloorTileItemWhiteDiagonalMini
 
 - type: tile
-  id: FloorWhiteOffset
   parent: BaseStationTile
+  id: FloorWhiteOffset
   name: tiles-white-floor-offset
   sprite: /Textures/_Carpmosia/Tiles/Basic/White/white_offset.png
   footstepSounds:
