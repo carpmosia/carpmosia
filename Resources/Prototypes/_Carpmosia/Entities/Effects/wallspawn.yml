@@ -1,0 +1,15 @@
+- type: entity
+  parent: WallSpawnAsteroid
+  id: WallSpawnAsteroidBananium
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: SpawnOnDespawn
+    prototype: AsteroidRockBananium
+
+- type: entity
+  parent: WallSpawnAsteroid
+  id: WallSpawnAsteroidBananiumCrab
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: SpawnOnDespawn
+    prototype: AsteroidRockBananiumCrab
