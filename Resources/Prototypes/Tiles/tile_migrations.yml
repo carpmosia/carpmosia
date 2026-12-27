@@ -74,6 +74,7 @@
 # 2026/07/22
 # The respritening! With this one simple trick, i give 200 mappers a collective aneurysm.
 
+# Carpmosia-start - Respritening
 # - type: tileAlias
 #   id: FloorBrassReebe
 #   target: FloorSteelDamaged
@@ -132,7 +133,7 @@
 
 # - type: tileAlias
 #   id: FloorPlasmaMarble
-#   target: FloorWhiteMarble # Carpmosia-edit - Respritening
+#   target: FloorWhiteMarble
 
 # - type: tileAlias
 #   id: FloorEighties
@@ -141,11 +142,13 @@
 # - type: tileAlias
 #   id: FloorArcadeBlue2
 #   target: FloorArcadeBlue
+# Carpmosia-end - Respritening
 
 - type: tileAlias
   id: FloorHydro
   target: FloorSteel
 
+# Carpmosia-start - Respritening
 # - type: tileAlias
 #   id: FloorElevatorShaft
 #   target: FloorDark
@@ -162,9 +165,9 @@
 #   id: FloorMiningDark
 #   target: FloorDarkPlastic
 
-- type: tileAlias # <--
-  id: FloorRockVault
-  target: FloorSteel
+# - type: tileAlias
+#   id: FloorRockVault
+#   target: FloorSteel
 
 # - type: tileAlias
 #   id: FloorShowroom
@@ -181,6 +184,7 @@
 # - type: tileAlias
 #   id: FloorWhiteSlatsContinuous
 #   target: FloorWhiteVerticalSlatsBordered
+# Carpmosia-end - Respritening
 
 - type: tileAlias
   id: FloorMono
@@ -194,28 +198,29 @@
 # More respritening
 - type: tileAlias
   id: FloorGrassLight
-  target: FloorGrassJungle
+  target: FloorGrassJungle # Carpmosia-edit - Respritening
 
 - type: tileAlias
   id: FloorLightAstroGrass
-  target: FloorAstroGrassJungle
+  target: FloorAstroGrassJungle # Carpmosia-edit - Respritening
 
 - type: tileAlias
   id: FloorIronsandTile
-  target: FloorAsteroidTile
+  target: FloorAsteroidTile # Carpmosia-edit - Respritening
 
 - type: tileAlias
   id: FloorIronsandConcrete
-  target: FloorConcrete
+  target: FloorConcrete # Carpmosia-edit - Respritening
 
 - type: tileAlias
   id: FloorIronsandConcreteMono
-  target: FloorConcreteMono
+  target: FloorConcreteMono # Carpmosia-edit - Respritening
 
 - type: tileAlias
   id: FloorIronsandConcreteSmooth
-  target: FloorConcreteSmooth
+  target: FloorConcreteSmooth # Carpmosia-edit - Respritening
 
+# Carpmosia-start - Respritening
 # - type: tileAlias
 #   id: FloorGrayConcrete
 #   target: FloorConcrete
@@ -239,6 +244,7 @@
 # - type: tileAlias
 #   id: FloorOldConcreteSmooth
 #   target: FloorConcreteSmooth
+# Carpmosia-end - Respritening
 
 - type: tileAlias
   id: IronsandPacked
@@ -296,9 +302,11 @@
   id: FloorSnowDug
   target: FloorSnow
 
+# Carpmosia-start - Respritening
 # - type: tileAlias
 #   id: FloorTechMaint
 #   target: FloorTechMaint2
+# Carpmosia-end - Respritening
 
 - type: tileAlias
   id: FloorXenoborg
@@ -324,6 +332,8 @@
   id: FloorDarkSquiggly
   target: FloorExoHorizontal
 
+# Carpmosia-start - Respritening
 # - type: tileAlias
 #   id: FloorAsphalt
 #   target: FloorConcrete
+# Carpmosia-end - Respritening
