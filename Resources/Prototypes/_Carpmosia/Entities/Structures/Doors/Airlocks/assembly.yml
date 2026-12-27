@@ -35,3 +35,14 @@
   - type: Sprite
     sprite: _Carpmosia/Structures/Doors/Airlocks/Glass/cargo-logistics.rsi
     state: assembly
+
+#Clockwork
+- type: entity
+  parent: AirlockAssembly
+  id: AirlockAssemblyClockwork
+  suffix: Clockwork
+
+- type: entity
+  parent: AirlockAssembly
+  id: AirlockAssemblyClockworkGlass
+  suffix: Clockwork, Glass

@@ -1,4 +1,30 @@
 - type: entity
+  parent: WallSolid
+  id: WallNecropolis
+
+- type: entity
+  parent: WallSolid
+  id: WallVaultAlien
+
+- type: entity
+  parent: WallSolid
+  id: WallVaultRock
+
+- type: entity
+  parent: WallSolid
+  id: WallVaultSandstone
+
+- type: entity
+  parent: WallBrick
+  id: WallCult
+
+- type: entity
+  parent: WallMarble
+  id: WallRiveted
+
+#region Rust
+
+- type: entity
   parent: WallReinforcedDiagonal
   id: WallReinforcedDiagonalRust
   suffix: rusted
@@ -17,3 +43,47 @@
     sprite: _Carpmosia/Structures/Walls/solid-rust-diagonal.rsi
   - type: Icon
     sprite: _Carpmosia/Structures/Walls/solid-rust-diagonal.rsi
+
+#endregion
+#region Cobblebrick
+
+- type: entity
+  parent: WallConcrete
+  id: WallCobblebrick
+
+- type: entity
+  parent: WallConcrete
+  id: WallAsteroidCobblebrick
+
+- type: entity
+  parent: WallConcrete
+  id: WallBasaltCobblebrick
+
+- type: entity
+  parent: WallConcrete
+  id: WallChromiteCobblebrick
+
+- type: entity
+  parent: WallConcrete
+  id: WallSandCobblebrick
+
+- type: entity
+  parent: WallConcrete
+  id: WallSnowCobblebrick
+
+#endregion
+#region Material
+
+- type: entity
+  parent: WallRockSnow
+  id: WallIce
+
+- type: entity
+  parent: WallSolid
+  id: WallPlastic
+
+- type: entity
+  parent: WallGold
+  id: WallBananium
+
+#endregion
