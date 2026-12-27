@@ -1,0 +1,136 @@
+#region Dark
+
+- type: tile
+  id: FloorDarkDiagonal
+  parent: BaseStationTile
+  name: tiles-dark-floor-diagonal
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Dark/dark_diagonal.png
+  variants: 4
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemDarkDiagonal
+
+- type: tile
+  id: FloorDarkDiagonalMini
+  parent: BaseStationTile
+  name: tiles-dark-floor-diagonal-mini
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Dark/dark_diagonal_mini.png
+  variants: 4
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemDarkDiagonalMini
+
+- type: tile
+  id: FloorDarkOffset
+  parent: BaseStationTile
+  name: tiles-dark-floor-offset
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Dark/dark_offset.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemDarkOffset
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorDarkSlatsContinuous
+  name: tiles-dark-floor-slats-continuous
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Dark/dark_slats_continuous.png
+  variants: 4
+  itemDrop: FloorTileItemDarkSlatsContinuous
+  allowRotationMirror: true
+
+#endregion
+#region Gray
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorSteelDiagonal
+  name: tiles-steel-floor-diagonal
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Gray/steel_diagonal.png
+  variants: 4
+  itemDrop: FloorTileItemSteelDiagonal
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorSteelDiagonalMini
+  name: tiles-steel-floor-diagonal-mini
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Gray/steel_diagonal_mini.png
+  variants: 4
+  itemDrop: FloorTileItemSteelDiagonalMini
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorSteelOffset
+  name: tiles-steel-floor-offset
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Gray/steel_offset.png
+  itemDrop: FloorTileItemSteelOffset
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorSteelSlatsContinuous
+  name: tiles-steel-floor-slats-continuous
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Gray/steel_slats_continuous.png
+  variants: 4
+  itemDrop: FloorTileItemSteelSlatsContinuous
+  allowRotationMirror: true
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorSteelDirty
+  name: tiles-dirty-steel-floor
+  sprite: /Textures/_Carpmosia/Tiles/Basic/Gray/steel_dirty.png
+  variants: 4
+  footstepSounds:
+    collection: FootstepPlating
+  itemDrop: FloorTileItemDirty
+
+#endregion
+#region White
+
+- type: tile
+  id: FloorWhiteDiagonal
+  parent: BaseStationTile
+  name: tiles-white-floor-diagonal
+  sprite: /Textures/_Carpmosia/Tiles/Basic/White/white_diagonal.png
+  variants: 4
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemWhiteDiagonal
+
+- type: tile
+  id: FloorWhiteDiagonalMini
+  parent: BaseStationTile
+  name: tiles-white-floor-diagonal-mini
+  sprite: /Textures/_Carpmosia/Tiles/Basic/White/white_diagonal_mini.png
+  variants: 4
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemWhiteDiagonalMini
+
+- type: tile
+  id: FloorWhiteOffset
+  parent: BaseStationTile
+  name: tiles-white-floor-offset
+  sprite: /Textures/_Carpmosia/Tiles/Basic/White/white_offset.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemWhiteOffset
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorWhiteSlatsContinuous
+  name: tiles-white-floor-slats-continuous
+  sprite: /Textures/_Carpmosia/Tiles/Basic/White/white_slats_continuous.png
+  variants: 4
+  itemDrop: FloorTileItemWhiteSlatsContinuous
+  allowRotationMirror: true
+
+#endregion
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorTechMaint
+  name: tiles-techmaint-floor
+  sprite: /Textures/_Carpmosia/Tiles/Basic/tech_maint.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemTechmaint

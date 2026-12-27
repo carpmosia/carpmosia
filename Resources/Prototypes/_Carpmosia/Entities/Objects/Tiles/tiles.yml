@@ -1,0 +1,292 @@
+#region Dark
+
+- type: entity
+  parent: FloorTileItemDark
+  id: FloorTileItemDarkDiagonal
+  name: dark steel diagonal tile
+  components:
+  - type: Sprite
+    state: dark-diagonal
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorDarkDiagonal
+  - type: Stack
+    stackType: FloorTileDarkDiagonal
+
+- type: entity
+  parent: FloorTileItemDark
+  id: FloorTileItemDarkDiagonalMini
+  name: dark steel diagonal mini tile
+  components:
+  - type: Sprite
+    state: dark-diagonal-mini
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorDarkDiagonalMini
+  - type: Stack
+    stackType: FloorTileDarkDiagonalMini
+
+- type: entity
+  parent: FloorTileItemDark
+  id: FloorTileItemDarkOffset
+  name: offset dark steel tile
+  components:
+  - type: Sprite
+    state: dark-offset
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorDarkOffset
+  - type: Stack
+    stackType: FloorTileDarkOffset
+
+- type: entity
+  parent: FloorTileItemDark
+  id: FloorTileItemDarkSlatsContinuous
+  name: dark steel continuous slat tile
+  components:
+  - type: Sprite
+    state: dark-vertical-slats
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorDarkSlatsContinuous
+  - type: Stack
+    stackType: FloorTileDarkSlatsContinuous
+
+#endregion
+#region Gray
+
+- type: entity
+  parent: FloorTileItemSteel
+  id: FloorTileItemSteelDiagonal
+  name: steel diagonal tile
+  components:
+  - type: Sprite
+    state: steel-diagonal
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorSteelDiagonal
+  - type: Stack
+    stackType: FloorTileSteelDiagonal
+
+- type: entity
+  parent: FloorTileItemSteel
+  id: FloorTileItemSteelDiagonalMini
+  name: steel diagonal mini tile
+  components:
+  - type: Sprite
+    state: steel-diagonal-mini
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorSteelDiagonalMini
+  - type: Stack
+    stackType: FloorTileSteelDiagonalMini
+
+- type: entity
+  parent: FloorTileItemSteel
+  id: FloorTileItemSteelOffset
+  name: offset steel tile
+  components:
+  - type: Sprite
+    state: steel-offset
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorSteelOffset
+  - type: Stack
+    stackType: FloorTileSteelOffset
+
+- type: entity
+  parent: FloorTileItemSteel
+  id: FloorTileItemSteelSlatsContinuous
+  name: steel continuous slat tile
+  components:
+  - type: Sprite
+    state: steel-vertical-slats
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorSteelSlatsContinuous
+  - type: Stack
+    stackType: FloorTileSteelSlatsContinuous
+
+#endregion
+#region White
+
+- type: entity
+  parent: FloorTileItemWhite
+  id: FloorTileItemWhiteDiagonal
+  name: white steel diagonal tile
+  components:
+  - type: Sprite
+    state: white-diagonal
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorWhiteDiagonal
+  - type: Stack
+    stackType: FloorTileWhiteDiagonal
+
+- type: entity
+  parent: FloorTileItemWhite
+  id: FloorTileItemWhiteDiagonalMini
+  name: white steel diagonal mini tile
+  components:
+  - type: Sprite
+    state: white-diagonal-mini
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorWhiteDiagonalMini
+  - type: Stack
+    stackType: FloorTileWhiteDiagonalMini
+
+- type: entity
+  parent: FloorTileItemWhite
+  id: FloorTileItemWhiteOffset
+  name: offset white steel tile
+  components:
+  - type: Sprite
+    state: white-offset
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorWhiteOffset
+  - type: Stack
+    stackType: FloorTileWhiteOffset
+
+- type: entity
+  parent: FloorTileItemWhite
+  id: FloorTileItemWhiteSlatsContinuous
+  name: white steel continuous slat tile
+  components:
+  - type: Sprite
+    state: white-vertical-slats
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorWhiteSlatsContinuous
+  - type: Stack
+    stackType: FloorTileWhiteSlatsContinuous
+
+#endregion
+#region Retro
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemArcadeBlue2
+  name: blue arcade floor
+  components:
+  - type: Sprite
+    state: arcadeblue2
+  - type: Item
+    heldPrefix: generic
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorArcadeBlue2
+  - type: Stack
+    stackType: FloorTileStackArcadeBlue2
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemEighties
+  name: eighties floor
+  components:
+  - type: Sprite
+    state: eighties
+  - type: Item
+    heldPrefix: eighties
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorEighties
+  - type: Stack
+    stackType: FloorTileStackEighties
+
+#endregion
+
+- type: entity
+  name: showroom tile
+  parent: FloorTileItemBase
+  id: FloorTileItemShowroom
+  components:
+  - type: Sprite
+    state: showroom
+  - type: Item
+    heldPrefix: showroom
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorShowroom
+  - type: Stack
+    stackType: FloorTileShowroom
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemElevatorShaft
+  name: elevator shaft tile
+  components:
+  - type: Sprite
+    state: dark
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorElevatorShaft
+  - type: Stack
+    stackType: FloorTileElevatorShaft
+
+- type: entity
+  parent: FloorTileItemBase
+  name: rock vault tile
+  id: FloorTileItemRockVault
+  components:
+  - type: Sprite
+    state: rockvault
+  - type: Item
+    heldPrefix: steel
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorRockVault
+  - type: Stack
+    stackType: FloorTileRockVault
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemDirty
+  name: dirty tile
+  components:
+  - type: Sprite
+    state: dirty
+  - type: Item
+    heldPrefix: dirty
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorSteelDirty
+  - type: Stack
+    stackType: FloorTileDirty
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemTechmaint
+  name: techmaint floor
+  components:
+  - type: Sprite
+    state: techfloor
+  - type: Item
+    heldPrefix: dark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorTechMaint
+  - type: Stack
+    stackType: FloorTileTechmaint

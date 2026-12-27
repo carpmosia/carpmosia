@@ -1,0 +1,59 @@
+- type: tile
+  parent: BaseStationTile
+  id: FloorGrayConcrete
+  name: tiles-gray-concrete-tile
+  sprite: /Textures/_Carpmosia/Tiles/Concrete/grayconcrete.png
+  variants: 4
+  itemDrop: FloorTileItemGrayConcrete
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorGrayConcreteMono
+  name: tiles-gray-concrete-slab
+  sprite: /Textures/_Carpmosia/Tiles/Concrete/grayconcrete_mono.png
+  variants: 4
+  itemDrop: FloorTileItemGrayConcreteMono
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorGrayConcreteSmooth
+  name: tiles-gray-concrete-smooth
+  sprite: /Textures/_Carpmosia/Tiles/Concrete/grayconcrete_smooth.png
+  variants: 4
+  itemDrop: FloorTileItemGrayConcreteSmooth
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorOldConcrete
+  name: tiles-old-concrete-tile
+  sprite: /Textures/_Carpmosia/Tiles/Concrete/oldconcrete.png
+  variants: 4
+  itemDrop: FloorTileItemOldConcrete
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorOldConcreteMono
+  name: tiles-old-concrete-slab
+  sprite: /Textures/_Carpmosia/Tiles/Concrete/oldconcrete_mono.png
+  variants: 4
+  itemDrop: FloorTileItemOldConcreteMono
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorOldConcreteSmooth
+  name: tiles-old-concrete-smooth
+  sprite: /Textures/_Carpmosia/Tiles/Concrete/oldconcrete_smooth.png
+  variants: 4
+  itemDrop: FloorTileItemOldConcreteSmooth
+
+- type: tile
+  id: FloorAsphalt
+  name: tiles-asphalt
+  sprite: /Textures/_Carpmosia/Tiles/Concrete/asphalt.png
+  variants: 10
+  baseTurf: FloorDirt
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepTile
+  heatCapacity: 10000
+  weather: true

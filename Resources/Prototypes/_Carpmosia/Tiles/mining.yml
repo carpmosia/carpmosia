@@ -1,0 +1,26 @@
+- type: tile
+  parent: BaseStationTile
+  id: FloorMining
+  name: tiles-mining-tile
+  sprite: /Textures/_Carpmosia/Tiles/Mining/mining_floor.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemMining
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorMiningDark
+  name: tiles-mining-dark-tile
+  sprite: /Textures/_Carpmosia/Tiles/Mining/mining_floor_dark.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemMiningDark
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorMiningLight
+  name: tiles-mining-light-tile
+  sprite: /Textures/_Carpmosia/Tiles/Mining/mining_floor_light.png
+  footstepSounds:
+    collection: FootstepTile
+  itemDrop: FloorTileItemMiningLight

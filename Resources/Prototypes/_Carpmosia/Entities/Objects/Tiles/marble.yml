@@ -1,0 +1,31 @@
+- type: entity
+  parent: FloorTileItemWhiteMarble
+  id: FloorTileItemUraniumMarble
+  name: uranium marble tile
+  components:
+  - type: Sprite
+    state: uranium-marble
+  - type: Item
+    heldPrefix: uranium-marble
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorUraniumMarble
+  - type: Stack
+    stackType: FloorTileUraniumMarble
+
+- type: entity
+  parent: FloorTileItemWhiteMarble
+  id: FloorTileItemPlasmaMarble
+  name: plasma marble tile
+  components:
+  - type: Sprite
+    state: plasmarble
+  - type: Item
+    heldPrefix: plasmarble
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorPlasmaMarble
+  - type: Stack
+    stackType: FloorTilePlasmaMarble
