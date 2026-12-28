@@ -1,0 +1,15 @@
+- type: tile
+  parent: FloorWhiteMarble
+  id: FloorUraniumMarble
+  name: tiles-white-marble
+  sprite: /Textures/_Carpmosia/Tiles/Marble/uranium-marble.png
+  variants: 8
+  itemDrop: FloorTileItemUraniumMarble
+
+- type: tile
+  parent: FloorWhiteMarble
+  id: FloorPlasmaMarble
+  name: tiles-white-marble
+  sprite: /Textures/_Carpmosia/Tiles/Marble/plasma-marble.png
+  variants: 8
+  itemDrop: FloorTileItemPlasmaMarble

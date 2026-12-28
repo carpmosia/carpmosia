@@ -1,0 +1,11 @@
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileBrassFilled
+  name: stack-uranium-marble-floor
+  spawn: FloorTileItemBrassFilled
+
+- type: stack
+  parent: BaseTileStack
+  id: FloorTileBrassReebe
+  name: stack-plasma-marble-floor
+  spawn: FloorTileItemBrassReebe

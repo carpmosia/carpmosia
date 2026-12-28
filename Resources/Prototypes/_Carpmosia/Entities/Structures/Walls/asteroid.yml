@@ -1,0 +1,210 @@
+#region Bananium
+
+- type: entity
+  abstract: true
+  id: BaseVeinBananium
+  suffix: Bananium
+  description: An ore vein rich with bananium.
+  components:
+  - type: OreVein
+    oreChance: 1.0
+    currentOre: OreBananium
+  - type: Sprite
+    layers:
+    - state: rock_bananium
+      sprite: _Carpmosia/Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinBananium, AsteroidRock ]
+  id: AsteroidRockBananium
+
+- type: entity
+  parent: [ BaseVeinBananium, AsteroidRock ]
+  id: AsteroidRockBananiumCrab
+  suffix: Bananium Crab
+  components:
+  - type: OreVein
+    currentOre: OreBananiumCrab
+
+- type: entity
+  parent: [ BaseVeinBananium, IronRock ]
+  id: IronRockBananium
+
+- type: entity
+  parent: [ BaseVeinBananium, WallRock ]
+  id: WallRockBananium
+  components:
+  - type: EntityRemap
+    mask:
+      AsteroidRock: AsteroidRockBananium
+      WallRockChromite: WallRockChromiteBananium
+      WallRockBasalt: WallRockBasaltBananium
+      WallRockSand: WallRockSandBananium
+      WallRockSnow: WallRockSnowBananium
+
+- type: entity
+  parent: [ BaseVeinBananium, WallRockSnow ]
+  id: WallRockSnowBananium
+
+- type: entity
+  parent: [ BaseVeinBananium, WallRockSand ]
+  id: WallRockSandBananium
+
+- type: entity
+  parent: [ BaseVeinBananium, WallRockChromite ]
+  id: WallRockChromiteBananium
+
+#endregion
+#region Basalt
+
+- type: entity
+  parent: WallRock
+  id: WallRockBasalt
+  name: basalt
+  components:
+  - type: Icon
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    state: stone
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+  - type: IconSmooth
+    key: stone
+    states:
+    - !type:EdgeSpriteSmoothing
+      mask: [ stone ]
+      base: stone-
+
+- type: entity
+  parent: [ BaseVeinCoal, WallRockBasalt ]
+  id: WallRockBasaltCoal
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_coal
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinGold, WallRockBasalt ]
+  id: WallRockBasaltGold
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_gold
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinDiamond, WallRockBasalt ]
+  id: WallRockBasaltDiamond
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_diamond
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinPlasma, WallRockBasalt ]
+  id: WallRockBasaltPlasma
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_phoron
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinQuartz, WallRockBasalt ]
+  id: WallRockBasaltQuartz
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_quartz
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinSilver, WallRockBasalt ]
+  id: WallRockBasaltSilver
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_silver
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinBananium, WallRockBasalt ]
+  id: WallRockBasaltBananium
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_bananium
+      sprite: _Carpmosia/Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinSteel, WallRockBasalt ]
+  id: WallRockBasaltTin
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_tin
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinUranium, WallRockBasalt ]
+  id: WallRockBasaltUranium
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_uranium
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinArtifactFragment, WallRockBasalt ]
+  id: WallRockBasaltArtifactFragment
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_salt
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]
+
+- type: entity
+  parent: [ BaseVeinSalt, WallRockBasalt ]
+  id: WallRockBasaltSalt
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Walls/stone-basalt.rsi
+    layers:
+    - state: stone
+    - state: rock_artifact_fragment
+      sprite: Structures/Walls/stone-ore.rsi
+      map: [ "enum.MiningScannerVisualLayers.Overlay" ]

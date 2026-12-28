@@ -848,39 +848,49 @@ CratePartsT3T4: null
 CratePartsT4: null
 
 # 2026-07-16
-WallNecropolis: WallSolid
-WallVaultAlien: WallSolid
-WallVaultRock: WallSolid
-WallVaultSandstone: WallSolid
+# Carpmosia-start - Respritening
+# WallNecropolis: WallSolid
+# WallVaultAlien: WallSolid
+# WallVaultRock: WallSolid
+# WallVaultSandstone: WallSolid
+# Carpmosia-end - Respritening
 WallSandstone: WallSolid
 WallDiamond: WallReinforced
-WallCult: WallBrick
-WallClown: WallGold
+# Carpmosia-start - Respritening
+# WallCult: WallBrick
+WallClown: WallBananium
+# Carpmosia-end - Respritening
 WallClock: WallBrass
-WallPlastic: WallSolid
-ClockworkGrille: Grille
-ClockworkGrilleBroken: GrilleBroken
-ClockworkGrilleDiagonal: GrilleDiagonal
-ClockworkWindow: Window
-ClockworkWindowDiagonal: WindowDiagonal
-WindowClockworkDirectional: WindowDirectional
-WindoorClockwork: Windoor
-WindoorAssemblyClockwork: WindoorAssembly
-PinionAirlock: Airlock
-PinionAirlockGlass: AirlockGlass
-PinionAirlockAssembly: AirlockAssembly
-BananiumDoor: GoldDoor
+# Carpmosia-start - Respritening
+# WallPlastic: WallSolid
+ClockworkGrille: CrosshatchGrille
+ClockworkGrilleBroken: CrosshatchGrilleBroken
+ClockworkGrilleDiagonal: CrosshatchGrilleDiagonal
+# ClockworkWindow: Window
+# ClockworkWindowDiagonal: WindowDiagonal
+# WindowClockworkDirectional: WindowDirectional
+# WindoorClockwork: Windoor
+# WindoorAssemblyClockwork: WindoorAssembly
+PinionAirlock: AirlockClockwork
+PinionAirlockGlass: AirlockClockworkGlass
+PinionAirlockAssembly: AirlockAssemblyClockwork
+# BananiumDoor: GoldDoor
+# Carpmosia-end - Respritening
 EncrustedIronstoneDoor: SilverDoor
 IronstoneDoor: SilverDoor
-WallSnowCobblebrick: WallBrick
-WallSandCobblebrick: WallBrick
-WallChromiteCobblebrick: WallBrick
+# Carpmosia-start - Respritening
+# WallSnowCobblebrick: WallBrick
+# WallSandCobblebrick: WallBrick
+# WallChromiteCobblebrick: WallBrick
+# Carpmosia-end - Respritening
 WallAndesiteCobblebrick: WallBrick
 WallIronsandCobblebrick: WallBrick
-WallCobblebrick: WallConcrete
-WallAsteroidCobblebrick: WallConcrete
-WallBasaltCobblebrick: WallConcrete
-WallIce: WallRockSnow
+# Carpmosia-start - Respritening
+# WallCobblebrick: WallConcrete
+# WallAsteroidCobblebrick: WallConcrete
+# WallBasaltCobblebrick: WallConcrete
+# WallIce: WallRockSnow
+# Carpmosia-end - Respritening
 
 #2026-07-17
 WeaponRifleM90GrenadeLauncher: null
@@ -944,37 +954,39 @@ BlastDoorXenoborg: BlastDoorXeno
 BlastDoorXenoborgOpen: BlastDoorXenoOpen
 
 ### Dark Tiles
-FloorTileItemDarkDiagonalMini: FloorTileItemDark
-FloorTileItemDarkDiagonal: FloorTileItemDark
-FloorTileItemDarkOffset: FloorTileItemDark
-FloorTileItemDarkSlatsContinuous: FloorTileItemDarkVerticalSlatsBordered
+# Carpmosia-start - Respritening
+# FloorTileItemDarkDiagonalMini: FloorTileItemDark
+# FloorTileItemDarkDiagonal: FloorTileItemDark
+# FloorTileItemDarkOffset: FloorTileItemDark
+# FloorTileItemDarkSlatsContinuous: FloorTileItemDarkVerticalSlatsBordered
 
 ### Steel Tiles
-FloorTileItemSteelDiagonalMini: FloorTileItemSteel
-FloorTileItemSteelDiagonal: FloorTileItemSteel
-FloorTileItemSteelOffset: FloorTileItemSteel
-FloorTileItemShowroom: FloorTileItemSteel
-FloorTileItemSteelSlatsContinuous: FloorTileItemSteelVerticalSlatsBordered
+# FloorTileItemSteelDiagonalMini: FloorTileItemSteel
+# FloorTileItemSteelDiagonal: FloorTileItemSteel
+# FloorTileItemSteelOffset: FloorTileItemSteel
+# FloorTileItemShowroom: FloorTileItemSteel
+# FloorTileItemSteelSlatsContinuous: FloorTileItemSteelVerticalSlatsBordered
 
 ### White Tiles
-FloorTileItemWhiteDiagonalMini: FloorTileItemWhite
-FloorTileItemWhiteDiagonal: FloorTileItemWhite
-FloorTileItemWhiteOffset: FloorTileItemWhite
-FloorTileItemWhiteSlatsContinuous: FloorTileItemWhiteVerticalSlatsBordered
+# FloorTileItemWhiteDiagonalMini: FloorTileItemWhite
+# FloorTileItemWhiteDiagonal: FloorTileItemWhite
+# FloorTileItemWhiteOffset: FloorTileItemWhite
+# FloorTileItemWhiteSlatsContinuous: FloorTileItemWhiteVerticalSlatsBordered
 
 ### Misc Tiles
-FloorTileItemUraniumMarble: FloorTileItemDarkMarble
-FloorTileItemPlasmaMarble: FloorTileItemWhiteMarble
-FloorTileItemEighties: FloorTileItemArcadeBlue
-FloorTileItemArcadeBlue2: FloorTileItemArcadeBlue
-FloorTileItemElevatorShaft: FloorTileItemDark
-FloorTileItemMining: FloorTileItemDarkPlastic
-FloorTileItemMiningLight: FloorTileItemDarkPlastic
-FloorTileItemMiningDark: FloorTileItemDarkPlastic
-FloorTileItemRockVault: FloorTileItemSteel
-FloorTileItemBrassReebe: null
-FloorTileItemBrassFilled: null
-FloorBananiumEntity: null
+# FloorTileItemUraniumMarble: FloorTileItemDarkMarble
+# FloorTileItemPlasmaMarble: FloorTileItemWhiteMarble
+# FloorTileItemEighties: FloorTileItemArcadeBlue
+# FloorTileItemArcadeBlue2: FloorTileItemArcadeBlue
+# FloorTileItemElevatorShaft: FloorTileItemDark
+# FloorTileItemMining: FloorTileItemDarkPlastic
+# FloorTileItemMiningLight: FloorTileItemDarkPlastic
+# FloorTileItemMiningDark: FloorTileItemDarkPlastic
+# FloorTileItemRockVault: FloorTileItemSteel
+# FloorTileItemBrassReebe: null
+# FloorTileItemBrassFilled: null
+# FloorBananiumEntity: null
+# Carpmosia-end - Respritening
 FloorTileItemMono: FloorTileItemSteel
 
 # 2026-07-23
@@ -995,42 +1007,46 @@ IronsandStep: null
 # TurnstileGenpopEnter: EnergyGateGenpopEnter
 # TurnstileGenpopLeave: EnergyGateGenpopLeave
 # Turnstile: EnergyGate
+# MetalDoor: SilverDoor
+# MiningWindow: ReinforcedWindow
+# MiningWindowDiagonal: ReinforcedWindowDiagonal
 # Carpmosia-end - Respritening
-MetalDoor: SilverDoor
-MiningWindow: ReinforcedWindow
-MiningWindowDiagonal: ReinforcedWindowDiagonal
-FloorTileItemLightAstroGrass: FloorTileItemAstroGrass
-FloorTileItemGrayConcrete: FloorTileItemConcrete
-FloorTileItemGrayConcreteMono: FloorTileItemConcreteMono
-FloorTileItemGrayConcreteSmooth: FloorTileItemConcreteSmooth
-FloorTileItemOldConcrete: FloorTileItemConcrete
-FloorTileItemOldConcreteMono: FloorTileItemConcreteMono
-FloorTileItemOldConcreteSmooth: FloorTileItemConcreteSmooth
+FloorTileItemLightAstroGrass: FloorTileItemJungleAstroGrass
+# Carpmosia-start - Respritening
+# FloorTileItemGrayConcrete: FloorTileItemConcrete
+# FloorTileItemGrayConcreteMono: FloorTileItemConcreteMono
+# FloorTileItemGrayConcreteSmooth: FloorTileItemConcreteSmooth
+# FloorTileItemOldConcrete: FloorTileItemConcrete
+# FloorTileItemOldConcreteMono: FloorTileItemConcreteMono
+# FloorTileItemOldConcreteSmooth: FloorTileItemConcreteSmooth
+# Carpmosia-end - Respritening
 FloorTileItemIronsandConcrete: null
 FloorTileItemIronsandConcreteMono: null
 FloorTileItemIronsandConcreteSmooth: null
 IronSandstone: IronRock
 IronSandstoneMining: IronRock
-AsteroidRockBananium: AsteroidRock
-AsteroidRockBananiumCrab: AsteroidRock
-IronRockBananium: IronRock
-WallRockBananium: WallRock
-WallRockChromiteBananium: WallRockChromite
-WallRockSandBananium: WallRockSand
-WallRockSnowBananium: WallRockSnow
-MeteorRockBananium: AsteroidRock
-WallRockBasalt: WallRock
-WallRockBasaltCoal: WallRockCoal
-WallRockBasaltGold: WallRockGold
-WallRockBasaltDiamond: WallRockDiamond
-WallRockBasaltPlasma: WallRockPlasma
-WallRockBasaltQuartz: WallRockQuartz
-WallRockBasaltSilver: WallRockSilver
-WallRockBasaltBananium: WallRock
-WallRockBasaltTin: WallRockTin
-WallRockBasaltUranium: WallRockUranium
-WallRockBasaltArtifactFragment: WallRockArtifactFragment
-WallRockBasaltSalt: WallRockSalt
+# Carpmosia-start - Respritening
+# AsteroidRockBananium: AsteroidRock
+# AsteroidRockBananiumCrab: AsteroidRock
+# IronRockBananium: IronRock
+# WallRockBananium: WallRock
+# WallRockChromiteBananium: WallRockChromite
+# WallRockSandBananium: WallRockSand
+# WallRockSnowBananium: WallRockSnow
+MeteorRockBananium: AsteroidRockBananium
+# WallRockBasalt: WallRock
+# WallRockBasaltCoal: WallRockCoal
+# WallRockBasaltGold: WallRockGold
+# WallRockBasaltDiamond: WallRockDiamond
+# WallRockBasaltPlasma: WallRockPlasma
+# WallRockBasaltQuartz: WallRockQuartz
+# WallRockBasaltSilver: WallRockSilver
+# WallRockBasaltBananium: WallRock
+# WallRockBasaltTin: WallRockTin
+# WallRockBasaltUranium: WallRockUranium
+# WallRockBasaltArtifactFragment: WallRockArtifactFragment
+# WallRockBasaltSalt: WallRockSalt
+# Carpmosia-end - Respritening
 WallRockAndesite: WallRock
 WallRockAndesiteCoal: WallRockCoal
 WallRockAndesiteGold: WallRockGold
@@ -1038,12 +1054,12 @@ WallRockAndesiteDiamond: WallRockDiamond
 WallRockAndesitePlasma: WallRockPlasma
 WallRockAndesiteQuartz: WallRockQuartz
 WallRockAndesiteSilver: WallRockSilver
-WallRockAndesiteBananium: WallRock
+WallRockAndesiteBananium: WallRockBananium # Carpmosia-edit - Respritening
 WallRockAndesiteTin: WallRockTin
 WallRockAndesiteUranium: WallRockUranium
 WallRockAndesiteArtifactFragment: WallRockArtifactFragment
 WallRockAndesiteSalt: WallRockSalt
-FloorTileItemTechmaint: FloorTileItemSteelMaint
+# FloorTileItemTechmaint: FloorTileItemSteelMaint # Carpmosia-edit - Respritening
 FloorTileItemXeno: FloorTileItemExoViscera
 FloorTileItemXenoSteel: FloorTileItemExoHull
 FloorTileItemXenoSteelCorner: FloorTileItemExoCornerSW
@@ -1058,17 +1074,21 @@ FloorChromiteChasm: FloorChasmEntity
 
 # 2026-08-06
 FloorTileItemHydro: FloorTileItemSteel
-WallRiveted: WallMarble
-WallSpawnAsteroidBananium: null
-WallSpawnAsteroidBananiumCrab: null
+# Carpmosia-start - Respritening
+# WallRiveted: WallMarble
+# WallSpawnAsteroidBananium: null
+# WallSpawnAsteroidBananiumCrab: null
+# Carpmosia-end - Respritening
 
 # 2026-08-11
-FloorTileItemDirty: null
-PinionAirlockAssemblyGlass: AirlockAssemblyGlass
-AnomalyRockBananium: AnomalyRockCoal
-ClockworkGirder: Girder
+# Carpmosia-start - Respritening
+# FloorTileItemDirty: null
+PinionAirlockAssemblyGlass: AirlockAssemblyClockworkGlass
+# AnomalyRockBananium: AnomalyRockCoal
+# ClockworkGirder: Girder
+# Carpmosia-end - Respritening
 BaseAsteroidRock: AsteroidRock
-ButtonFrameExit: ButtonFrameWhite
+# ButtonFrameExit: ButtonFrameWhite # Carpmosia-edit - Respritening
 
 # 2026-08-12
 WindoorSecure: Windoor

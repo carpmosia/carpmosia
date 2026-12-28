@@ -1,0 +1,50 @@
+- type: tile
+  parent: FloorArcadeBlue
+  id: FloorArcadeBlue2
+  name: tiles-blue-arcade-floor
+  sprite: /Textures/Tiles/arcadeblue2.png
+  itemDrop: FloorTileItemArcadeBlue2
+
+- type: tile
+  parent: FloorArcadeBlue
+  id: FloorEighties
+  name: tiles-eighties-floor
+  sprite: /Textures/Tiles/eighties.png
+  itemDrop: FloorTileItemEighties
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorShowroom
+  name: tiles-showroom-floor
+  sprite: /Textures/_Carpmosia/Tiles/showroom.png
+  itemDrop: FloorTileItemShowroom
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorElevatorShaft
+  name: tiles-elevator-shaft
+  sprite: /Textures/_Carpmosia/Tiles/elevator_shaft.png
+  footstepSounds:
+    collection: FootstepHull
+  itemDrop: FloorTileItemElevatorShaft
+
+- type: tile
+  parent: BaseStationTile
+  id: FloorRockVault
+  name: tiles-rock-floor
+  sprite: /Textures/_Carpmosia/Tiles/rock_vault.png
+  footstepSounds:
+    collection: FootstepAsteroid
+  itemDrop: FloorTileItemRockVault
+
+- type: tile
+  parent: FloorCave
+  id: FloorCaveDirt
+  name: tiles-cave-dirt
+  sprite: /Textures/_Carpmosia/Tiles/Cave/cavedirt.png
+  variants: 8
+  baseTurf: Space
+  isSubfloor: true
+  footstepSounds:
+    collection: FootstepAsteroid
+  heatCapacity: 10000

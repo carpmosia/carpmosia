@@ -1,0 +1,15 @@
+- type: entity
+  parent: Window
+  id: ClockworkWindow
+
+- type: entity
+  parent: WindowDiagonal
+  id: ClockworkWindowDiagonal
+
+- type: entity
+  parent: WindowDirectional
+  id: WindowClockworkDirectional
+
+- type: entity
+  parent: WindowDirectionalCorner
+  id: WindowClockworkDirectionalCorner

@@ -1,0 +1,47 @@
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemMining
+  name: mining tile
+  components:
+  - type: Sprite
+    state: mining
+  - type: Item
+    heldPrefix: mining
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorMining
+  - type: Stack
+    stackType: FloorTileMining
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemMiningDark
+  name: dark mining tile
+  components:
+  - type: Sprite
+    state: miningdark
+  - type: Item
+    heldPrefix: miningdark
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorMiningDark
+  - type: Stack
+    stackType: FloorTileMiningDark
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemMiningLight
+  name: light mining tile
+  components:
+  - type: Sprite
+    state: mininglight
+  - type: Item
+    heldPrefix: mininglight
+  - type: FloorTile
+    outputs:
+    - Plating
+    - FloorMiningLight
+  - type: Stack
+    stackType: FloorTileMiningLight

@@ -1,0 +1,37 @@
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemBrassFilled
+  name: filled brass plate
+  components:
+  - type: Sprite
+    state: brass-filled
+  - type: Item
+    heldPrefix: brass
+  - type: FloorTile
+    outputs:
+    - PlatingBrass
+    - FloorBrassFilled
+  - type: Stack
+    stackType: FloorTileBrassFilled
+  # - type: Construction Carpmosia-TODO - Readd construction
+  #   graph: TilesBrass
+  #   node: filledPlate
+
+- type: entity
+  parent: FloorTileItemBase
+  id: FloorTileItemBrassReebe
+  name: smooth brass plate
+  components:
+  - type: Sprite
+    state: reebe
+  - type: Item
+    heldPrefix: brass
+  - type: FloorTile
+    outputs:
+    - PlatingBrass
+    - FloorBrassReebe
+  - type: Stack
+    stackType: FloorTileBrassReebe
+  # - type: Construction Carpmosia-TODO - Readd construction
+  #   graph: TilesBrass
+  #   node: reebe
