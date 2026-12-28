@@ -1,0 +1,15 @@
+- type: entity
+  parent: StatueOrnateClown
+  id: StatueBananiumClown
+  name: bananium savior statue
+  description: A bananium statue. It portrays the return of the savior who will rise up and lead the clowns to the great honk.
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Structures/Decoration/statue-bananium-clown.rsi
+    state: icon
+    offset: "0.0,0.46875"
+  - type: Damageable
+    damageModifierSet: BananiumMod
+  - type: Construction
+    graph: BananiumStatueClown
+    node: bananiumStatueClown
