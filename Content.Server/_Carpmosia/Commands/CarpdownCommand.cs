@@ -15,6 +15,15 @@ public sealed partial class CarpdownCommand : LocalizedCommands
     public override void Execute(IConsoleShell shell, string argStr, string[] args)
     {
         var reason = argStr.Replace("carpdown", "").Trim();
-        _server.Shutdown(string.IsNullOrEmpty(reason) ? "Server restart" : reason);
+        _server.Shutdown(string.IsNullOrEmpty(reason) ? Loc.GetString("cmd-carpdown-default") : reason);
+    }
+
+    public override CompletionResult GetCompletion(IConsoleShell shell, string[] args)
+    {
+        return args.Length switch
+        {
+            0 => CompletionResult.Empty,
+            _ => CompletionResult.FromHint(Loc.GetString("cmd-carpdown-hint"))
+        };
     }
 }
