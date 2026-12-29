@@ -135,6 +135,7 @@
   - type: Sprite
     sprite: Structures/Walls/grille-diagonal.rsi
     layers:
+    - state: state0 # Carpmosia-edit - Respritening
     - state: electrified_diagonal
       sprite: Effects/electricity.rsi
       map: ["enum.ElectrifiedLayers.Sparks"]
