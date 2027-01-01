@@ -281,7 +281,7 @@
   parent: [ClothingOuterHardsuitBase, BaseSecurityContraband]
   id: ClothingOuterHardsuitWarden
   name: warden's hardsuit
-  description: A specialized riot suit geared to combat low pressure environments.
+  description: Generations of designs originally tracing from "void-capable riot gear" have produced a robust hardsuit that is often the first [bold]or last[/bold] line of defense. #Carpmosia-edit -reworked warden's hardsuit
   components:
   - type: Sprite
     sprite: Clothing/OuterClothing/Hardsuits/security-warden.rsi
@@ -295,14 +295,18 @@
   - type: Armor
     modifiers:
       coefficients:
-        Blunt: 0.4
-        Slash: 0.5
-        Piercing: 0.6
-        Heat: 0.8
+        # Carpmosia-start - reworked warden's hardsuit
+        Blunt: 0.3
+        Slash: 0.4
+        Piercing: 0.4
+        Heat: 0.6
+        # Carpmosia-end - reworked warden's hardsuit
         Caustic: 0.7
   - type: ClothingSpeedModifier
-    walkModifier: 0.7
-    sprintModifier: 0.7
+    # Carpmosia-start - reworked warden's hardsuit
+    walkModifier: 0.6
+    sprintModifier: 0.6
+    # Carpmosia-end - reworked warden's hardsuit
   - type: HeldSpeedModifier
   - type: ToggleableClothing
     clothingPrototype: ClothingHeadHelmetHardsuitWarden
