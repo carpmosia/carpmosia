@@ -1,13 +1,13 @@
 - type: ghostRole
-  id: SyndicateKitti
-  name: ghost-role-information-syndicate-kitti-reinforcement-name
-  description: ghost-role-information-syndicate-kitti-reinforcement-description
+  id: SyndicateAwawi
+  name: ghost-role-information-syndicate-awawi-reinforcement-name
+  description: ghost-role-information-syndicate-awawi-reinforcement-description
   rules: ghost-role-information-syndicate-reinforcement-rules
-  entityPrototype: MobKittiSyndicateAgent
+  entityPrototype: MobAwawiSyndicateAgent
 
 - type: ghostRole
-  id: SyndicateKittiNukeops
-  name: ghost-role-information-syndicate-kitti-reinforcement-name
-  description: ghost-role-information-syndicate-kitti-reinforcement-description
+  id: SyndicateAwawiNukeops
+  name: ghost-role-information-syndicate-awawi-reinforcement-name
+  description: ghost-role-information-syndicate-awawi-reinforcement-description
   rules: ghost-role-information-nukeop-reinforcement-rules
-  entityPrototype: MobKittiSyndicateAgentNukeops
+  entityPrototype: MobAwawiSyndicateAgentNukeops

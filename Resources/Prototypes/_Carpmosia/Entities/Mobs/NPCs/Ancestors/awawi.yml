@@ -111,3 +111,35 @@
   - type: PermanentStatusEffects
     statusEffects:
     - StatusEffectClumsyAwawi
+
+- type: entity
+  parent: MobBaseAwawi
+  id: MobBaseSyndicateAwawi
+  suffix: syndicate base
+  components:
+  - type: MobThresholds
+    thresholds:
+      0: Alive
+      100: Critical
+      200: Dead
+  - type: NpcFactionMember
+    factions:
+    - Syndicate
+  - type: Loadout
+    prototypes: [SyndicateOperativeGearMonkey]
+
+- type: entity
+  parent: MobBaseSyndicateAwawi
+  id: MobAwawiSyndicateAgent
+  suffix: syndicate agent
+  components:
+    # make the player a traitor once its taken
+  - type: AutoTraitor
+    profile: TraitorReinforcement
+
+- type: entity
+  parent: MobBaseSyndicateAwawi
+  id: MobAwawiSyndicateAgentNukeops # Reinforcement exclusive to nukeops uplink
+  suffix: NukeOps
+  components:
+  - type: NukeOperative
