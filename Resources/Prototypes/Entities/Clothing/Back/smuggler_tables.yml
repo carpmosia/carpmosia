@@ -648,6 +648,10 @@
     - id: KittiCube
       amount: 1, 10
     # Carpmosia-end - Kitti
+    # Carpmosia-start - Awawi
+    - id: AwawiCube
+      amount: 1, 10
+    # Carpmosia-end - Awawi
     - id: CowCube
       amount: !type:RangeNumberSelector
         range: 1, 10

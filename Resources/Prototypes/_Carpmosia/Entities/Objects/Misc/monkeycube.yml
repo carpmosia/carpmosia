@@ -25,3 +25,31 @@
   - type: SpawnItemsOnUse
     items:
     - id: KittiCube
+
+- type: entity
+  parent: BoxCardboard
+  id: AwawiCubeBox
+  name: awawi cube box
+  description: Drymate brand awawi cubes. Just add water!
+  components:
+  - type: EntityTableContainerFill
+    containers:
+      storagebase:
+        id: AwawiCubeWrapped
+        amount: 8
+  - type: Sprite
+    sprite: _Carpmosia/Objects/Misc/monkeycube.rsi
+    state: box_awawi
+
+- type: entity
+  parent: BaseWrappedCube
+  id: AwawiCubeWrapped
+  name: awawi cube
+  description: Unwrap this to get a awawi cube.
+  components:
+  - type: Sprite
+    sprite: _Carpmosia/Objects/Misc/monkeycube.rsi
+    state: wrapper_awawi
+  - type: SpawnItemsOnUse
+    items:
+    - id: AwawiCube
