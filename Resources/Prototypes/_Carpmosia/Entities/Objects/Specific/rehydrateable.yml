@@ -6,3 +6,12 @@
   - type: Rehydratable
     possibleSpawns:
     - MobKitti
+
+- type: entity
+  parent: RehydratableAnimalCube
+  id: AwawiCube
+  name: awawi cube
+  components:
+  - type: Rehydratable
+    possibleSpawns:
+    - MobAwawi
