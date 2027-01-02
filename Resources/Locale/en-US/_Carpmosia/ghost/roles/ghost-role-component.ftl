@@ -7,3 +7,9 @@ ghost-role-information-kitti-description = Where's the meow at?
 
 ghost-role-information-syndicate-kitti-reinforcement-name = Syndicate Kitti Agent
 ghost-role-information-syndicate-kitti-reinforcement-description = Someone needs reinforcements. You, a trained kitti, will help them.
+
+ghost-role-information-awawi-name = Awawi
+ghost-role-information-awawi-description = Advanced chicken.
+
+ghost-role-information-syndicate-awawi-reinforcement-name = Syndicate Awawi Agent
+ghost-role-information-syndicate-awawi-reinforcement-description = Someone needs reinforcements. You, a trained awawi, will help them.

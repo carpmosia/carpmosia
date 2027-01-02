@@ -13,3 +13,20 @@
     clumsySound: *SoundKittiScream
   - type: ClumsyVaultStatusEffect
     clumsySound: *SoundKittiScream
+
+- type: entity
+  parent: [ StatusEffectClumsyAll, MobStatusEffectBase ]
+  id: StatusEffectClumsyAwawi
+  components:
+  - type: ClumsyCatchStatusEffect
+    clumsySound: &SoundAwawiScream
+      path: /Audio/_Carpmosia/Voice/Avali/avali_scream.ogg
+  - type: ClumsyDefibStatusEffect
+    clumsySound: *SoundAwawiScream
+  - type: ClumsyGunStatusEffect
+    clumsySound: *SoundAwawiScream
+  - type: ClumsyInjectorStatusEffect
+    clumsySound: *SoundAwawiScream
+  - type: ClumsyVaultStatusEffect
+    clumsySound: *SoundAwawiScream
+
