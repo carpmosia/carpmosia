@@ -1,4 +1,4 @@
-# Cat accent
+# Awawi accent
 accent-words-awawi-1 = Awa
 accent-words-awawi-2 = Awi
 accent-words-awawi-3 = Awo
